@@ -1,0 +1,59 @@
+diff --git a/tools/financial-video/README.md b/tools/financial-video/README.md
+index 8d699e4..a28fcd7 100644
+--- a/tools/financial-video/README.md
++++ b/tools/financial-video/README.md
+@@ -2,6 +2,8 @@
+ 
+ Codex lấy dữ liệu và phép tính từ Vibe, biên tập lời bình và thiết kế từng cảnh. KLineCharts vẽ biểu đồ mặc định từ dữ liệu đã lưu. Cảnh thiết kế riêng có thể vẽ trực tiếp từ cùng nguồn. VieNeu tạo lời đọc và mốc phụ đề. HyperFrames ghép hình, chuyển động và âm thanh thành MP4.
+ 
++Nhận diện dùng đúng [wordmark CenterQuant](../../apps/mysterieslab/public/assets/center-quant/wordmark-alpine-v1.webp), giữ nguyên biểu tượng, chữ và tỷ lệ; không thay bằng chữ “CQ” hay tự vẽ lại logo. Composition mặc định tự chép asset chính thức vào `assets/centerquant-wordmark.webp`. Cảnh thiết kế riêng dùng cùng asset đó. Kịch bản và hình tập trung vào nội dung, phụ đề và logo; lưu nguồn cùng giới hạn ở hồ sơ tập thay vì chồng các ghi chú không cần thiết lên phim. Nhãn dự phóng cần mô tả đúng bản chất dữ liệu.
++
+ ## Tạo một tập
+ 
+ Từ Git root, tạo một thư mục riêng ngoài Git với quyền đọc của người vận hành. Chuẩn bị Node 22.19 trở lên, Python 3, Docker, FFmpeg, Chrome headless, Playwright và dependencies đã khóa của repo. Cài phiên bản HyperFrames đã khóa bằng `npm ci --prefix tools/financial-video`. Các ví dụ dùng đường dẫn tuyệt đối của thư mục tập phim trong `EPISODE`. Đặt `HF_CLI` thành đường dẫn tới `tools/financial-video/node_modules/hyperframes/bin/hyperframes.mjs`. Đặt các đường dẫn `PLAYWRIGHT_JS`, `GSAP_JS`, `CHROME`, `SPEECH_IMAGE` và `SPEECH_MODELS` theo môi trường dựng.
+@@ -54,4 +56,4 @@ Khi nhận tư liệu từ Horizon, đưa file đã duyệt vào assets của c
+ 
+ ## Nghiệm thu
+ 
+-Kiểm trong MP4 các mốc ngày, đơn vị, giá trị chỉ báo, hình và lời tại thời điểm chuyển cảnh. Tập đầu phải qua phép kiểm định dạng, đọc toàn bộ hình/tiếng và đối chiếu trên khung điện thoại. Ghi lại thời gian dựng, hồ sơ dữ liệu và biên nhận xuất để có thể dựng lại cùng tập.
++Kiểm trong MP4 các mốc ngày, đơn vị, giá trị chỉ báo, hình và lời tại thời điểm chuyển cảnh. Với biểu đồ tự vẽ, chừa khoảng đệm riêng giữa nhãn trục và thân nến, râu nến hoặc điểm dữ liệu; kiểm tra cả trong lúc biểu đồ xuất hiện dần. Tập đầu phải qua phép kiểm định dạng, đọc toàn bộ hình/tiếng và đối chiếu trên khung điện thoại. Ghi lại thời gian dựng, hồ sơ dữ liệu và biên nhận xuất để có thể dựng lại cùng tập.
+diff --git a/tools/financial-video/compose.mjs b/tools/financial-video/compose.mjs
+index 549d47b..cd9876f 100644
+--- a/tools/financial-video/compose.mjs
++++ b/tools/financial-video/compose.mjs
+@@ -42,6 +42,9 @@ if (selected.length) {
+ await cp(join(episode,'assets'),join(dir,'assets'),{recursive:true}).catch(error => {
+   if (error.code !== 'ENOENT') throw error;
+ });
++// Keep the official CenterQuant wordmark, including its mark, in default scenes.
++await copyFile(new URL('../../apps/mysterieslab/public/assets/center-quant/wordmark-alpine-v1.webp', import.meta.url),
++  join(dir,'assets','centerquant-wordmark.webp'));
+ await copyFile(new URL('./film.css',import.meta.url), join(dir,'film.css'));
+ await copyFile(gsap, join(dir,'gsap.min.js'));
+ 
+@@ -67,7 +70,7 @@ for (const scene of scenes) {
+     return `<div id="caption-${scene.id}-${index}" class="caption clip" data-start="${seconds(absolute)}" data-duration="${seconds(end-absolute)}" data-track-index="4">${escape(display)}</div>`;
+   }).join('');
+   const customScene = await optional('scenes/' + scene.id + '.html');
+-  const standardScene = `<header class="masthead"><strong>CENTERQUANT</strong><span class="identity">${escape(story.context)}</span></header>
++  const standardScene = `<header class="masthead"><img class="masthead-logo" src="assets/centerquant-wordmark.webp" alt="CenterQuant"><span class="identity">${escape(story.context)}</span></header>
+     <div class="headline"><p class="topic">${escape(scene.eyebrow)}</p><h1>${escape(scene.title)}</h1></div>
+     <div class="chart-meta"><span>${escape(story.as_of)}</span><span class="series-legend">${legend}</span></div>
+     ${chart}<div class="key">${escape(scene.insight)}</div>`;
+diff --git a/tools/financial-video/film.css b/tools/financial-video/film.css
+index 8956e2f..916ddec 100644
+--- a/tools/financial-video/film.css
++++ b/tools/financial-video/film.css
+@@ -20,10 +20,10 @@ body { margin: 0 }
+ .masthead {
+   position: absolute; left: 64px; top: 127px; right: 65px;
+   display: flex; align-items: center; justify-content: space-between;
+-  padding-bottom: 23px; border-bottom: 2px solid #61716d;
++  padding-bottom: 12px; border-bottom: 2px solid #61716d;
+   font-size: 27px; line-height: 1; font-weight: 700;
+ }
+-.masthead strong { letter-spacing: .1em; color: var(--gold) }
++.masthead-logo { display: block; width: 205px; height: auto; object-fit: contain }
+ .identity { color: #d8e2df; font-variant-numeric: tabular-nums }
+ .headline { position: absolute; left: 64px; top: 220px; right: 94px }
+ .topic { color: var(--gold); font-size: 32px; font-weight: 700; margin: 0 0 16px }

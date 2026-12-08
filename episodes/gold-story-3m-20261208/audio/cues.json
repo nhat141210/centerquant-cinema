@@ -1,0 +1,138 @@
+{
+  "fps": 30,
+  "sample_rate": 48000,
+  "durationFrames": 5628,
+  "duration": 187.6,
+  "cues": [
+    {
+      "id": "hook",
+      "text": "Cuối tháng mười một, vàng rơi xuống vùng thấp của nhịp giảm. Chỉ vài ngày sau, giá bật lên mạnh. Liệu đây là khởi đầu của một xu hướng mới? Hãy lần theo câu chuyện của giá để xem điều gì còn cần được xác nhận.",
+      "caption": "Vàng bật hơn 10% từ đáy gần đây.\nXu hướng tăng đã trở lại?",
+      "startFrame": 12,
+      "endFrame": 320,
+      "captionEndFrame": 344,
+      "start": 0.4,
+      "end": 10.666666666666666
+    },
+    {
+      "id": "peak",
+      "text": "Từ đầu năm, vàng lên rất cao rồi trượt xuống trong nhiều tháng. Cuối tháng mười một, lực bán đẩy giá về đáy của nhịp giảm. Sau đó, người mua kéo giá hồi lên. Nhịp hồi rất rõ; nhưng bức tranh dài hạn vẫn yếu. Giờ ta cần biết liệu bên mua có giữ được đà hay không.",
+      "caption": "Một nhịp hồi rõ rệt,\ntrong xu hướng dài hơn còn yếu.",
+      "startFrame": 344,
+      "endFrame": 757,
+      "captionEndFrame": 783,
+      "start": 11.466666666666667,
+      "end": 25.233333333333334
+    },
+    {
+      "id": "rebound",
+      "text": "Phóng to ngày bảy tháng mười hai. Vàng chạm khoảng ba nghìn tám trăm hai mươi ba đô một ounce, nhưng đóng cửa gần ba nghìn bảy trăm bảy mươi tám. Bên mua đẩy giá lên nhưng chưa giữ được hết mức tăng. Khoảng cách này là manh mối về sức mạnh cú hồi.",
+      "caption": "07/12 · Đỉnh 3.823\nĐóng cửa 3.778 USD/oz",
+      "startFrame": 783,
+      "endFrame": 1153,
+      "captionEndFrame": 1174,
+      "start": 26.1,
+      "end": 38.43333333333333
+    },
+    {
+      "id": "ma",
+      "text": "Mỗi cây nến tóm tắt một ngày: râu trên là giá cao nhất, râu dưới là thấp nhất; thân nối giá mở cửa với giá đóng cửa. Nến đỏ kết thúc thấp hơn lúc mở; xanh thì cao hơn. Phiên ấy thân đỏ: vàng đã lên cao, nhưng hụt xuống cuối ngày. Nến cho biết ai chiếm ưu thế hôm đó, chứ không nói ngày mai ra sao.",
+      "caption": "Một cây nến = một ngày:\nđỉnh · mở · đóng · đáy",
+      "startFrame": 1174,
+      "endFrame": 1676,
+      "captionEndFrame": 1702,
+      "start": 39.13333333333333,
+      "end": 55.86666666666667
+    },
+    {
+      "id": "ema",
+      "text": "Muốn nhìn xu hướng, hãy so giá với mức trung bình nhiều ngày. Đường này làm dịu cú giật ngắn hạn, như nhìn con đường thay vì từng ổ gà. Giá hiện cao hơn mức trung bình ngắn hạn, nên cú hồi đã có lực. Nhưng nó vẫn thấp hơn mức dài hạn. Vàng vừa vượt một bậc dốc, chưa thoát khỏi con dốc lớn.",
+      "caption": "Giá ở trên mức trung bình ngắn hạn,\nnhưng dưới mức dài hạn.",
+      "startFrame": 1702,
+      "endFrame": 2168,
+      "captionEndFrame": 2192,
+      "start": 56.733333333333334,
+      "end": 72.26666666666667
+    },
+    {
+      "id": "history1",
+      "text": "Ta còn soi lại lịch sử: khi đà tăng giảm về mức tương tự, giá ra sao trong hai mươi nến ngày sau đó? Có lúc vàng hồi tiếp, có lúc quay đầu giảm. Lịch sử như gương chiếu hậu: cho ta thấy những ngả đường từng có, chứ không nói lần này sẽ rẽ đâu.",
+      "caption": "Đà tương tự trong lịch sử:\nkết quả đi theo nhiều hướng.",
+      "startFrame": 2192,
+      "endFrame": 2560,
+      "captionEndFrame": 2586,
+      "start": 73.06666666666666,
+      "end": 85.33333333333333
+    },
+    {
+      "id": "yield",
+      "text": "Ta có thể nhìn lợi tức trái phiếu Mỹ sau lạm phát: nói đơn giản, đó là phần lãi còn lại sau khi tính giá cả tăng lên. Trái phiếu trả lãi, vàng thì không. Khi phần lãi này tăng, trái phiếu có thể hấp dẫn hơn vàng. Nhưng vừa qua, cả lợi tức và giá vàng đều tăng. Có nhiều lực kéo cùng lúc.",
+      "caption": "Lãi trái phiếu sau lạm phát tăng;\ngiá vàng cũng tăng.",
+      "startFrame": 2586,
+      "endFrame": 3054,
+      "captionEndFrame": 3078,
+      "start": 86.2,
+      "end": 101.8
+    },
+    {
+      "id": "etf",
+      "text": "Quỹ vàng cho phép nhà đầu tư nắm vàng qua một quỹ. Khi nhiều tiền chảy vào, quỹ tăng lượng vàng nắm giữ; khi vốn rút, lượng này giảm. Tháng mười, vốn chảy vào. Sang tháng mười một, dòng tiền đã quay ra. Đây chỉ là một mảnh nhu cầu, nhưng cho thấy nhà đầu tư chưa cùng nghiêng về một phía.",
+      "caption": "Quỹ vàng: vốn vào tháng 10,\nrút ra tháng 11.",
+      "startFrame": 3078,
+      "endFrame": 3513,
+      "captionEndFrame": 3537,
+      "start": 102.6,
+      "end": 117.1
+    },
+    {
+      "id": "calendar",
+      "text": "Manh mối kế tiếp là tin từ Mỹ. Quyết định của Fed có thể đổi kỳ vọng về lãi suất. Số liệu lạm phát cũng vậy. Kỳ vọng lãi suất tác động tới trái phiếu, rồi ảnh hưởng tới vàng. Thay vì đoán kết quả trước, hãy xem vàng phản ứng thế nào sau khi tin được công bố.",
+      "caption": "Tin từ Mỹ sắp tới:\nquyết định Fed · lạm phát",
+      "startFrame": 3537,
+      "endFrame": 3956,
+      "captionEndFrame": 3982,
+      "start": 117.9,
+      "end": 131.86666666666667
+    },
+    {
+      "id": "bull",
+      "text": "Vậy trong ba mươi ngày tới, dấu hiệu nào cho thấy cú hồi đang đứng vững? Hãy nhìn đỉnh phiên gần nhất. Nếu giá đóng cửa vượt mốc đó và những ngày sau vẫn giữ được bên trên, bên mua có thêm bằng chứng đang lấy lại quyền chủ động. Một cú chạm lên cao rồi rơi ngay thì chưa đủ.",
+      "caption": "Đóng cửa vượt đỉnh phiên 07/12\nvà giữ được phía trên.",
+      "startFrame": 3982,
+      "endFrame": 4399,
+      "captionEndFrame": 4423,
+      "start": 132.73333333333332,
+      "end": 146.63333333333333
+    },
+    {
+      "id": "bear",
+      "text": "Còn nếu giá đóng cửa xuống dưới đáy phiên ấy, nhịp hồi có thể hụt nền. Hãy quan sát vùng giá nơi đợt rơi trước từng chậm lại. Nhà phân tích gọi đây là hỗ trợ: nơi giá từng ngừng giảm hoặc bật lên. Nếu vùng này không giữ được, bức tranh ngắn hạn sẽ yếu hơn. Đó là điều kiện để theo dõi, không phải lời tiên đoán.",
+      "caption": "Đóng cửa dưới đáy phiên 07/12:\nnhịp hồi có thể hụt nền.",
+      "startFrame": 4423,
+      "endFrame": 4920,
+      "captionEndFrame": 4946,
+      "start": 147.43333333333334,
+      "end": 164.0
+    },
+    {
+      "id": "summary",
+      "text": "Vàng đã bật lên, nhưng chuyện tăng trở lại chưa được xác nhận. Giá ngắn hạn khá hơn; xu hướng dài chưa đổi. Lợi tức trái phiếu và dòng vốn quỹ cũng kéo theo hai hướng. Câu chuyện tiếp theo phụ thuộc vào việc giá giữ được các mốc đóng cửa thế nào, và thị trường phản ứng ra sao sau tin.",
+      "caption": "Nhịp hồi có thật.\nXu hướng lớn chưa được xác nhận.",
+      "startFrame": 4946,
+      "endFrame": 5395,
+      "captionEndFrame": 5419,
+      "start": 164.86666666666667,
+      "end": 179.83333333333334
+    },
+    {
+      "id": "outro",
+      "text": "Đến Center Quant để khám phá thêm biểu đồ và các phân tích thị trường.",
+      "caption": "",
+      "startFrame": 5419,
+      "endFrame": 5532,
+      "captionEndFrame": 5568,
+      "start": 180.63333333333333,
+      "end": 184.4
+    }
+  ]
+}

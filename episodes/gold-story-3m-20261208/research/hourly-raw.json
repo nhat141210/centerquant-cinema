@@ -1,0 +1,387 @@
+{
+  "request": {
+    "instrument": "xauusd",
+    "timeframe": "h1",
+    "from": "2026-12-06T00:00:00Z",
+    "to": "2026-12-09T00:00:00Z",
+    "root": "D:\\Center Quant\\gold-story-3m-20261208\\runtime\\hourly"
+  },
+  "retrieved_at": "2026-12-08T15:45:44.131978+00:00",
+  "response": {
+    "symbol": "xauusd",
+    "interval": "h1",
+    "price_basis": "bid",
+    "adapter_version": "dukascopy-node-1.52.0-observed-v1",
+    "generated_flat_rows_excluded": 23,
+    "artifacts": [
+      {
+        "hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115",
+        "url": "https://jetta.dukascopy.com/v1/candles/hour/XAU-USD/BID?from=1796083200000",
+        "fetched_at": "2026-12-08T15:45:44.092Z",
+        "cached": false
+      }
+    ],
+    "rows": [
+      {
+        "timestamp": 1796598000000,
+        "open": 3799.735,
+        "high": 3818.277,
+        "low": 3784.848,
+        "close": 3809.505,
+        "volume": 4769041,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796601600000,
+        "open": 3809.505,
+        "high": 3822.945,
+        "low": 3791.393,
+        "close": 3793.635,
+        "volume": 5381345,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796605200000,
+        "open": 3793.635,
+        "high": 3800.04,
+        "low": 3754.405,
+        "close": 3766.885,
+        "volume": 7266265,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796608800000,
+        "open": 3766.76,
+        "high": 3777.134,
+        "low": 3765.405,
+        "close": 3773.555,
+        "volume": 4934400,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796612400000,
+        "open": 3773.805,
+        "high": 3781.055,
+        "low": 3763.305,
+        "close": 3766.375,
+        "volume": 3424060,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796616000000,
+        "open": 3766.375,
+        "high": 3771.71,
+        "low": 3761.995,
+        "close": 3767.015,
+        "volume": 2801570,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796619600000,
+        "open": 3767.015,
+        "high": 3770.525,
+        "low": 3753.005,
+        "close": 3754.515,
+        "volume": 3752040,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796623200000,
+        "open": 3754.615,
+        "high": 3773.29,
+        "low": 3753.105,
+        "close": 3764.285,
+        "volume": 4130420,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796626800000,
+        "open": 3764.35,
+        "high": 3772.745,
+        "low": 3763.495,
+        "close": 3768.205,
+        "volume": 2359510,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796630400000,
+        "open": 3768.205,
+        "high": 3797.655,
+        "low": 3767.99,
+        "close": 3794.495,
+        "volume": 3263970,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796634000000,
+        "open": 3794.445,
+        "high": 3795.688,
+        "low": 3771.715,
+        "close": 3776.465,
+        "volume": 2702520,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796637600000,
+        "open": 3776.375,
+        "high": 3784.695,
+        "low": 3766.205,
+        "close": 3771.775,
+        "volume": 2747060,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796641200000,
+        "open": 3771.745,
+        "high": 3775.255,
+        "low": 3759.965,
+        "close": 3760.705,
+        "volume": 2689080,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796644800000,
+        "open": 3760.665,
+        "high": 3766.775,
+        "low": 3754.465,
+        "close": 3760.515,
+        "volume": 3246960,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796648400000,
+        "open": 3760.515,
+        "high": 3769.46,
+        "low": 3750.605,
+        "close": 3757.445,
+        "volume": 4308628,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796652000000,
+        "open": 3757.48,
+        "high": 3788.898,
+        "low": 3751.2,
+        "close": 3783.185,
+        "volume": 5010160,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796655600000,
+        "open": 3783.155,
+        "high": 3787.315,
+        "low": 3756.455,
+        "close": 3756.895,
+        "volume": 5209700,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796659200000,
+        "open": 3756.915,
+        "high": 3763.165,
+        "low": 3753.988,
+        "close": 3757.385,
+        "volume": 3726010,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796662800000,
+        "open": 3757.415,
+        "high": 3763.655,
+        "low": 3747.265,
+        "close": 3750.605,
+        "volume": 3298290,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796666400000,
+        "open": 3750.605,
+        "high": 3768.158,
+        "low": 3750.105,
+        "close": 3758.415,
+        "volume": 3021930,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796670000000,
+        "open": 3758.415,
+        "high": 3769.915,
+        "low": 3757.988,
+        "close": 3768.785,
+        "volume": 2418590,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796673600000,
+        "open": 3768.785,
+        "high": 3783.008,
+        "low": 3768.605,
+        "close": 3780.815,
+        "volume": 2417490,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796677200000,
+        "open": 3780.885,
+        "high": 3781.325,
+        "low": 3776.165,
+        "close": 3780.39,
+        "volume": 984121,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796680800000,
+        "open": 3780.39,
+        "high": 3780.39,
+        "low": 3780.39,
+        "close": 3780.39,
+        "volume": 0,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796684400000,
+        "open": 3774.736,
+        "high": 3795.255,
+        "low": 3773.405,
+        "close": 3777.625,
+        "volume": 2358405,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796688000000,
+        "open": 3777.66,
+        "high": 3783.64,
+        "low": 3761.25,
+        "close": 3762.42,
+        "volume": 2642175,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796691600000,
+        "open": 3762.42,
+        "high": 3790.315,
+        "low": 3762.42,
+        "close": 3784.825,
+        "volume": 4881425,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796695200000,
+        "open": 3784.845,
+        "high": 3793.155,
+        "low": 3770.325,
+        "close": 3780.125,
+        "volume": 4316690,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796698800000,
+        "open": 3780.125,
+        "high": 3790.245,
+        "low": 3777.285,
+        "close": 3788.915,
+        "volume": 2738160,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796702400000,
+        "open": 3788.915,
+        "high": 3788.925,
+        "low": 3766.305,
+        "close": 3775.325,
+        "volume": 2707310,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796706000000,
+        "open": 3775.325,
+        "high": 3785.845,
+        "low": 3768.965,
+        "close": 3777.765,
+        "volume": 4941688,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796709600000,
+        "open": 3777.875,
+        "high": 3788.475,
+        "low": 3777.205,
+        "close": 3785.685,
+        "volume": 3246710,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796713200000,
+        "open": 3785.685,
+        "high": 3790.698,
+        "low": 3773.265,
+        "close": 3781.375,
+        "volume": 2230660,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796716800000,
+        "open": 3781.375,
+        "high": 3785.335,
+        "low": 3772.445,
+        "close": 3775.175,
+        "volume": 2524960,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796720400000,
+        "open": 3775.185,
+        "high": 3783.385,
+        "low": 3772.065,
+        "close": 3778.745,
+        "volume": 2216990,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796724000000,
+        "open": 3778.725,
+        "high": 3785.615,
+        "low": 3775.445,
+        "close": 3781.175,
+        "volume": 1951980,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796727600000,
+        "open": 3781.095,
+        "high": 3787.345,
+        "low": 3778.645,
+        "close": 3782.905,
+        "volume": 1860920,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796731200000,
+        "open": 3783.145,
+        "high": 3783.685,
+        "low": 3765.435,
+        "close": 3771.895,
+        "volume": 2353140,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796734800000,
+        "open": 3772.045,
+        "high": 3776.965,
+        "low": 3756.885,
+        "close": 3769.255,
+        "volume": 3516775,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      },
+      {
+        "timestamp": 1796738400000,
+        "open": 3769.2,
+        "high": 3801.175,
+        "low": 3766.425,
+        "close": 3786.445,
+        "volume": 4466282,
+        "raw_hash": "11a955f48bf9940d5e0a8a3ce671d8e5aa8d54dad7aa2b96ceb0339fe0ec6115"
+      }
+    ]
+  }
+}

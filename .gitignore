@@ -1,0 +1,14 @@
+**/node_modules/
+**/.venv/
+**/venv/
+**/runtime/
+**/composition/
+**/exports/
+**/__pycache__/
+**/.hyperframes/
+**/*.pyc
+**/*.log
+**/.env*
+!**/.env.example
+**/waf-token.json
+models/

@@ -1,0 +1,7463 @@
+{
+  "version": "official_context_v3",
+  "symbol": "XAUUSD",
+  "market": "commodities",
+  "fetched_at": "2026-12-08T15:43:12.634103Z",
+  "evidence": [
+    {
+      "source": "cftc",
+      "status": "available",
+      "report_type": "legacy_futures_only",
+      "contract_code": "088691",
+      "contract_name": "GOLD - COMMODITY EXCHANGE INC.",
+      "underlying": "gold",
+      "contract_unit": "(CONTRACTS OF 100 TROY OUNCES)",
+      "observation_date": "2026-12-01",
+      "published_at": null,
+      "fetched_at": "2026-12-08T15:43:12.634103Z",
+      "positions_contracts": {
+        "open_interest": 349733,
+        "noncommercial_long": 205002,
+        "noncommercial_short": 53764,
+        "noncommercial_spreading": 53635,
+        "commercial_long": 50639,
+        "commercial_short": 222229,
+        "total_reportable_long": 309276,
+        "total_reportable_short": 329628,
+        "nonreportable_long": 40457,
+        "nonreportable_short": 20105
+      },
+      "reported_weekly_changes_contracts": {
+        "open_interest": -23830,
+        "noncommercial_long": 2295,
+        "noncommercial_short": 8406,
+        "noncommercial_spreading": -9267,
+        "commercial_long": -14296,
+        "commercial_short": -23506,
+        "total_reportable_long": -21268,
+        "total_reportable_short": -24367,
+        "nonreportable_long": -2562,
+        "nonreportable_short": 537
+      },
+      "source_url": "https://www.cftc.gov/dea/newcot/deafut.txt",
+      "schema_source_url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalViewable/cotvariableslegacy.html",
+      "interpretation": "Reported futures positioning, not spot Forex volume or motives of individual traders",
+      "point_in_time_verified": false
+    },
+    {
+      "source": "wgc",
+      "status": "available",
+      "series_id": "gold_etf_holdings_monthly",
+      "title": "Global gold-backed ETF holdings",
+      "unit": "tonnes",
+      "frequency": "monthly",
+      "observations": [
+        {
+          "observation_date": "2023-12-31",
+          "value": 3229.21,
+          "regional_tonnes": {
+            "North America": 1642.45,
+            "Europe": 1387.86,
+            "Asia": 139.26,
+            "Other": 59.64
+          }
+        },
+        {
+          "observation_date": "2024-01-31",
+          "value": 3178.48,
+          "regional_tonnes": {
+            "North America": 1606.24,
+            "Europe": 1370.31,
+            "Asia": 142.73,
+            "Other": 59.2
+          }
+        },
+        {
+          "observation_date": "2024-02-29",
+          "value": 3129.8399999999997,
+          "regional_tonnes": {
+            "North America": 1569.48,
+            "Europe": 1355.62,
+            "Asia": 146.0,
+            "Other": 58.74
+          }
+        },
+        {
+          "observation_date": "2024-03-31",
+          "value": 3116.63,
+          "regional_tonnes": {
+            "North America": 1574.27,
+            "Europe": 1333.61,
+            "Asia": 149.55,
+            "Other": 59.2
+          }
+        },
+        {
+          "observation_date": "2024-04-30",
+          "value": 3083.88,
+          "regional_tonnes": {
+            "North America": 1575.39,
+            "Europe": 1281.29,
+            "Asia": 169.04,
+            "Other": 58.16
+          }
+        },
+        {
+          "observation_date": "2024-05-31",
+          "value": 3092.25,
+          "regional_tonnes": {
+            "North America": 1573.09,
+            "Europe": 1286.94,
+            "Asia": 174.29,
+            "Other": 57.93
+          }
+        },
+        {
+          "observation_date": "2024-06-30",
+          "value": 3109.97,
+          "regional_tonnes": {
+            "North America": 1564.87,
+            "Europe": 1304.86,
+            "Asia": 181.66,
+            "Other": 58.58
+          }
+        },
+        {
+          "observation_date": "2024-07-31",
+          "value": 3158.04,
+          "regional_tonnes": {
+            "North America": 1590.56,
+            "Europe": 1321.46,
+            "Asia": 186.54,
+            "Other": 59.48
+          }
+        },
+        {
+          "observation_date": "2024-08-31",
+          "value": 3187.07,
+          "regional_tonnes": {
+            "North America": 1607.73,
+            "Europe": 1329.48,
+            "Asia": 187.18,
+            "Other": 62.68
+          }
+        },
+        {
+          "observation_date": "2024-09-30",
+          "value": 3205.79,
+          "regional_tonnes": {
+            "North America": 1623.95,
+            "Europe": 1327.76,
+            "Asia": 189.46,
+            "Other": 64.62
+          }
+        },
+        {
+          "observation_date": "2024-10-31",
+          "value": 3249.87,
+          "regional_tonnes": {
+            "North America": 1654.48,
+            "Europe": 1316.57,
+            "Asia": 213.65,
+            "Other": 65.17
+          }
+        },
+        {
+          "observation_date": "2024-11-30",
+          "value": 3221.91,
+          "regional_tonnes": {
+            "North America": 1655.23,
+            "Europe": 1290.19,
+            "Asia": 212.11,
+            "Other": 64.38
+          }
+        },
+        {
+          "observation_date": "2024-12-31",
+          "value": 3226.08,
+          "regional_tonnes": {
+            "North America": 1650.48,
+            "Europe": 1289.82,
+            "Asia": 221.44,
+            "Other": 64.34
+          }
+        },
+        {
+          "observation_date": "2025-01-31",
+          "value": 3261.7799999999997,
+          "regional_tonnes": {
+            "North America": 1644.62,
+            "Europe": 1329.52,
+            "Asia": 222.3,
+            "Other": 65.34
+          }
+        },
+        {
+          "observation_date": "2025-02-28",
+          "value": 3363.69,
+          "regional_tonnes": {
+            "North America": 1716.85,
+            "Europe": 1331.71,
+            "Asia": 248.52,
+            "Other": 66.61
+          }
+        },
+        {
+          "observation_date": "2025-03-31",
+          "value": 3456.85,
+          "regional_tonnes": {
+            "North America": 1784.3,
+            "Europe": 1345.52,
+            "Asia": 259.08,
+            "Other": 67.95
+          }
+        },
+        {
+          "observation_date": "2025-04-30",
+          "value": 3572.19,
+          "regional_tonnes": {
+            "North America": 1828.51,
+            "Europe": 1344.85,
+            "Asia": 328.72,
+            "Other": 70.11
+          }
+        },
+        {
+          "observation_date": "2025-05-31",
+          "value": 3553.21,
+          "regional_tonnes": {
+            "North America": 1812.93,
+            "Europe": 1346.48,
+            "Asia": 324.06,
+            "Other": 69.74
+          }
+        },
+        {
+          "observation_date": "2025-06-30",
+          "value": 3627.9900000000002,
+          "regional_tonnes": {
+            "North America": 1857.25,
+            "Europe": 1369.7,
+            "Asia": 329.53,
+            "Other": 71.51
+          }
+        },
+        {
+          "observation_date": "2025-07-31",
+          "value": 3650.57,
+          "regional_tonnes": {
+            "North America": 1869.71,
+            "Europe": 1380.65,
+            "Asia": 330.16,
+            "Other": 70.05
+          }
+        },
+        {
+          "observation_date": "2025-08-31",
+          "value": 3704.55,
+          "regional_tonnes": {
+            "North America": 1906.79,
+            "Europe": 1401.93,
+            "Asia": 325.98,
+            "Other": 69.85
+          }
+        },
+        {
+          "observation_date": "2025-09-30",
+          "value": 3853.67,
+          "regional_tonnes": {
+            "North America": 1996.18,
+            "Europe": 1439.37,
+            "Asia": 346.83,
+            "Other": 71.29
+          }
+        },
+        {
+          "observation_date": "2025-10-31",
+          "value": 3911.21,
+          "regional_tonnes": {
+            "North America": 2043.37,
+            "Europe": 1402.82,
+            "Asia": 393.39,
+            "Other": 71.63
+          }
+        },
+        {
+          "observation_date": "2025-11-30",
+          "value": 3952.68,
+          "regional_tonnes": {
+            "North America": 2050.7,
+            "Europe": 1410.71,
+            "Asia": 419.99,
+            "Other": 71.28
+          }
+        },
+        {
+          "observation_date": "2025-12-31",
+          "value": 4029.4,
+          "regional_tonnes": {
+            "North America": 2095.16,
+            "Europe": 1422.93,
+            "Asia": 438.09,
+            "Other": 73.22
+          }
+        },
+        {
+          "observation_date": "2026-01-31",
+          "value": 4149.87,
+          "regional_tonnes": {
+            "North America": 2138.56,
+            "Europe": 1435.63,
+            "Asia": 500.61,
+            "Other": 75.07
+          }
+        },
+        {
+          "observation_date": "2026-02-28",
+          "value": 4176.11,
+          "regional_tonnes": {
+            "North America": 2166.42,
+            "Europe": 1422.61,
+            "Asia": 511.73,
+            "Other": 75.35
+          }
+        },
+        {
+          "observation_date": "2026-03-31",
+          "value": 4091.83,
+          "regional_tonnes": {
+            "North America": 2079.45,
+            "Europe": 1415.14,
+            "Asia": 522.3,
+            "Other": 74.94
+          }
+        },
+        {
+          "observation_date": "2026-04-30",
+          "value": 4137.04,
+          "regional_tonnes": {
+            "North America": 2085.5,
+            "Europe": 1442.0,
+            "Asia": 533.71,
+            "Other": 75.83
+          }
+        },
+        {
+          "observation_date": "2026-05-31",
+          "value": 4121.4400000000005,
+          "regional_tonnes": {
+            "North America": 2076.98,
+            "Europe": 1443.21,
+            "Asia": 525.48,
+            "Other": 75.77
+          }
+        },
+        {
+          "observation_date": "2026-06-30",
+          "value": 4044.98,
+          "regional_tonnes": {
+            "North America": 2034.62,
+            "Europe": 1428.95,
+            "Asia": 507.95,
+            "Other": 73.46
+          }
+        },
+        {
+          "observation_date": "2026-07-31",
+          "value": 4068.54,
+          "regional_tonnes": {
+            "North America": 2034.9,
+            "Europe": 1446.3,
+            "Asia": 512.89,
+            "Other": 74.45
+          }
+        },
+        {
+          "observation_date": "2026-08-31",
+          "value": 4189.02,
+          "regional_tonnes": {
+            "North America": 2088.16,
+            "Europe": 1499.65,
+            "Asia": 526.33,
+            "Other": 74.88
+          }
+        },
+        {
+          "observation_date": "2026-09-30",
+          "value": 4256.77,
+          "regional_tonnes": {
+            "North America": 2115.88,
+            "Europe": 1521.36,
+            "Asia": 542.99,
+            "Other": 76.54
+          }
+        },
+        {
+          "observation_date": "2026-10-31",
+          "value": 4275.64,
+          "regional_tonnes": {
+            "North America": 2111.39,
+            "Europe": 1534.49,
+            "Asia": 552.58,
+            "Other": 77.18
+          }
+        },
+        {
+          "observation_date": "2026-11-30",
+          "value": 4254.150000000001,
+          "regional_tonnes": {
+            "North America": 2100.07,
+            "Europe": 1524.68,
+            "Asia": 550.58,
+            "Other": 78.82
+          }
+        }
+      ],
+      "regions": [
+        "North America",
+        "Europe",
+        "Asia",
+        "Other"
+      ],
+      "as_of_date": "2026-11-30",
+      "observation_date": "2026-11-30",
+      "published_at": "2026-11-30",
+      "provider_updated_at": "2026-11-30",
+      "fetched_at": "2026-12-08T15:43:12.634103Z",
+      "point_in_time_verified": false,
+      "source_url": "https://fsapi.gold.org/api/v11/charts/etfv2/revised/holdings-chart2",
+      "use": "Provider-reported ETF tonnage; not jewellery demand or central-bank reserves."
+    },
+    {
+      "source": "wgc",
+      "status": "available",
+      "series_id": "gold_etf_flows_monthly",
+      "title": "Global gold-backed ETF net flows",
+      "unit": "tonnes",
+      "frequency": "monthly",
+      "observations": [
+        {
+          "observation_date": "2023-12-31",
+          "value": -9.384618660000001,
+          "regional_tonnes": {
+            "North America": 11.21459828,
+            "Europe": -25.00048757,
+            "Asia": 3.38994302,
+            "Other": 1.01132761
+          }
+        },
+        {
+          "observation_date": "2024-01-31",
+          "value": -50.72914049999999,
+          "regional_tonnes": {
+            "North America": -36.21262725,
+            "Europe": -17.55768079,
+            "Asia": 3.47580174,
+            "Other": -0.4346342
+          }
+        },
+        {
+          "observation_date": "2024-02-29",
+          "value": -48.641004929999994,
+          "regional_tonnes": {
+            "North America": -36.75972553,
+            "Europe": -14.68373332,
+            "Asia": 3.26406207,
+            "Other": -0.46160815
+          }
+        },
+        {
+          "observation_date": "2024-03-31",
+          "value": -13.221297869999999,
+          "regional_tonnes": {
+            "North America": 4.78760016,
+            "Europe": -22.0162959,
+            "Asia": 3.55049078,
+            "Other": 0.45690709
+          }
+        },
+        {
+          "observation_date": "2024-04-30",
+          "value": -32.74081646,
+          "regional_tonnes": {
+            "North America": 1.11974564,
+            "Europe": -52.31780903,
+            "Asia": 19.49474401,
+            "Other": -1.03749708
+          }
+        },
+        {
+          "observation_date": "2024-05-31",
+          "value": 8.36730907,
+          "regional_tonnes": {
+            "North America": -2.29991065,
+            "Europe": 5.65312545,
+            "Asia": 5.24595915,
+            "Other": -0.23186488
+          }
+        },
+        {
+          "observation_date": "2024-06-30",
+          "value": 17.73527081,
+          "regional_tonnes": {
+            "North America": -8.21611191,
+            "Europe": 17.92031885,
+            "Asia": 7.3769869,
+            "Other": 0.65407697
+          }
+        },
+        {
+          "observation_date": "2024-07-31",
+          "value": 48.0569099,
+          "regional_tonnes": {
+            "North America": 25.68710706,
+            "Europe": 16.59716623,
+            "Asia": 4.87307689,
+            "Other": 0.89955972
+          }
+        },
+        {
+          "observation_date": "2024-08-31",
+          "value": 29.03923411,
+          "regional_tonnes": {
+            "North America": 17.17231446,
+            "Europe": 8.02244933,
+            "Asia": 0.64761002,
+            "Other": 3.1968603
+          }
+        },
+        {
+          "observation_date": "2024-09-30",
+          "value": 18.7159558,
+          "regional_tonnes": {
+            "North America": 16.21701362,
+            "Europe": -1.7226779,
+            "Asia": 2.27816156,
+            "Other": 1.94345852
+          }
+        },
+        {
+          "observation_date": "2024-10-31",
+          "value": 44.08259255,
+          "regional_tonnes": {
+            "North America": 30.52975151,
+            "Europe": -11.19035958,
+            "Asia": 24.19211739,
+            "Other": 0.55108323
+          }
+        },
+        {
+          "observation_date": "2024-11-30",
+          "value": -27.964802329999998,
+          "regional_tonnes": {
+            "North America": 0.75247986,
+            "Europe": -26.37636911,
+            "Asia": -1.54697232,
+            "Other": -0.79394076
+          }
+        },
+        {
+          "observation_date": "2024-12-31",
+          "value": 4.18021497,
+          "regional_tonnes": {
+            "North America": -4.74662383,
+            "Europe": -0.36693951,
+            "Asia": 9.33304774,
+            "Other": -0.03926943
+          }
+        },
+        {
+          "observation_date": "2025-01-31",
+          "value": 35.69200077,
+          "regional_tonnes": {
+            "North America": -5.86181684,
+            "Europe": 39.69467712,
+            "Asia": 0.85627942,
+            "Other": 1.00286107
+          }
+        },
+        {
+          "observation_date": "2025-02-28",
+          "value": 101.9079432,
+          "regional_tonnes": {
+            "North America": 72.23195708,
+            "Europe": 2.18628802,
+            "Asia": 26.22120872,
+            "Other": 1.26848938
+          }
+        },
+        {
+          "observation_date": "2025-03-31",
+          "value": 93.16365486999999,
+          "regional_tonnes": {
+            "North America": 67.44472857,
+            "Europe": 13.81039217,
+            "Asia": 10.56505206,
+            "Other": 1.34348207
+          }
+        },
+        {
+          "observation_date": "2025-04-30",
+          "value": 115.34319302,
+          "regional_tonnes": {
+            "North America": 44.21349798,
+            "Europe": -0.66452081,
+            "Asia": 69.6336477,
+            "Other": 2.16056815
+          }
+        },
+        {
+          "observation_date": "2025-05-31",
+          "value": -18.9791983,
+          "regional_tonnes": {
+            "North America": -15.58393743,
+            "Europe": 1.63297158,
+            "Asia": -4.6580025,
+            "Other": -0.37022995
+          }
+        },
+        {
+          "observation_date": "2025-06-30",
+          "value": 74.77294125,
+          "regional_tonnes": {
+            "North America": 44.31929532,
+            "Europe": 23.21802371,
+            "Asia": 5.47103938,
+            "Other": 1.76458284
+          }
+        },
+        {
+          "observation_date": "2025-07-31",
+          "value": 22.5850063,
+          "regional_tonnes": {
+            "North America": 12.46347794,
+            "Europe": 10.94337174,
+            "Asia": 0.63322105,
+            "Other": -1.45506443
+          }
+        },
+        {
+          "observation_date": "2025-08-31",
+          "value": 53.978083250000005,
+          "regional_tonnes": {
+            "North America": 37.08063975,
+            "Europe": 21.28582729,
+            "Asia": -4.1824848,
+            "Other": -0.20589899
+          }
+        },
+        {
+          "observation_date": "2025-09-30",
+          "value": 149.12068158,
+          "regional_tonnes": {
+            "North America": 89.39221626,
+            "Europe": 37.43764633,
+            "Asia": 20.8522853,
+            "Other": 1.43853369
+          }
+        },
+        {
+          "observation_date": "2025-10-31",
+          "value": 57.535526329999996,
+          "regional_tonnes": {
+            "North America": 47.18754982,
+            "Europe": -36.55020822,
+            "Asia": 46.55425587,
+            "Other": 0.34392886
+          }
+        },
+        {
+          "observation_date": "2025-11-30",
+          "value": 41.47326707,
+          "regional_tonnes": {
+            "North America": 7.3319885,
+            "Europe": 7.89051375,
+            "Asia": 26.60197094,
+            "Other": -0.35120612
+          }
+        },
+        {
+          "observation_date": "2025-12-31",
+          "value": 76.72374111,
+          "regional_tonnes": {
+            "North America": 44.45410227,
+            "Europe": 12.22508062,
+            "Asia": 18.10150116,
+            "Other": 1.94305706
+          }
+        },
+        {
+          "observation_date": "2026-01-31",
+          "value": 120.47109322,
+          "regional_tonnes": {
+            "North America": 43.40294174,
+            "Europe": 12.6949792,
+            "Asia": 62.52367645,
+            "Other": 1.84949583
+          }
+        },
+        {
+          "observation_date": "2026-02-28",
+          "value": 26.232115949999997,
+          "regional_tonnes": {
+            "North America": 27.85944339,
+            "Europe": -13.01592143,
+            "Asia": 11.1120652,
+            "Other": 0.27652879
+          }
+        },
+        {
+          "observation_date": "2026-03-31",
+          "value": -84.27305249000001,
+          "regional_tonnes": {
+            "North America": -86.97089216,
+            "Europe": -7.47395859,
+            "Asia": 10.57781668,
+            "Other": -0.40601842
+          }
+        },
+        {
+          "observation_date": "2026-04-30",
+          "value": 45.199434939999996,
+          "regional_tonnes": {
+            "North America": 6.05032549,
+            "Europe": 26.85871289,
+            "Asia": 11.40525941,
+            "Other": 0.88513715
+          }
+        },
+        {
+          "observation_date": "2026-05-31",
+          "value": -15.606080930000001,
+          "regional_tonnes": {
+            "North America": -8.52191327,
+            "Europe": 1.21045513,
+            "Asia": -8.23455207,
+            "Other": -0.06007072
+          }
+        },
+        {
+          "observation_date": "2026-06-30",
+          "value": -76.43955601,
+          "regional_tonnes": {
+            "North America": -42.35691774,
+            "Europe": -14.25526576,
+            "Asia": -17.5224248,
+            "Other": -2.30494771
+          }
+        },
+        {
+          "observation_date": "2026-07-31",
+          "value": 23.55358485,
+          "regional_tonnes": {
+            "North America": 0.28355354,
+            "Europe": 17.34367476,
+            "Asia": 4.93430046,
+            "Other": 0.99205609
+          }
+        },
+        {
+          "observation_date": "2026-08-31",
+          "value": 120.47516885,
+          "regional_tonnes": {
+            "North America": 53.25652231,
+            "Europe": 53.3496776,
+            "Asia": 13.44130514,
+            "Other": 0.4276638
+          }
+        },
+        {
+          "observation_date": "2026-09-30",
+          "value": 67.75475136,
+          "regional_tonnes": {
+            "North America": 27.72232162,
+            "Europe": 21.71745591,
+            "Asia": 16.66221775,
+            "Other": 1.65275608
+          }
+        },
+        {
+          "observation_date": "2026-10-31",
+          "value": 18.86346524,
+          "regional_tonnes": {
+            "North America": -4.49005329,
+            "Europe": 13.1257916,
+            "Asia": 9.58741935,
+            "Other": 0.64030758
+          }
+        },
+        {
+          "observation_date": "2026-11-30",
+          "value": -21.49487212,
+          "regional_tonnes": {
+            "North America": -11.32154301,
+            "Europe": -9.81350103,
+            "Asia": -2.00042293,
+            "Other": 1.64059485
+          }
+        }
+      ],
+      "regions": [
+        "North America",
+        "Europe",
+        "Asia",
+        "Other"
+      ],
+      "as_of_date": "2026-11-30",
+      "observation_date": "2026-11-30",
+      "published_at": "2026-11-30",
+      "provider_updated_at": "2026-11-30",
+      "fetched_at": "2026-12-08T15:43:12.634103Z",
+      "point_in_time_verified": false,
+      "source_url": "https://fsapi.gold.org/api/v11/charts/etfv2/revised/flows-chart2",
+      "use": "Signed monthly ETF tonnage; positive means net additions and negative means net redemptions."
+    },
+    {
+      "source": "wgc",
+      "status": "available",
+      "series_id": "gold_supply_demand_physical",
+      "title": "Gold supply and identified demand excluding OTC and Other",
+      "unit": "tonnes",
+      "frequency": "annual and quarterly",
+      "observations": [
+        {
+          "period": 2018,
+          "value": 4462.683,
+          "total_supply_tonnes": 4846.5324,
+          "gold_demand_excluding_otc_tonnes": 4462.683,
+          "otc_and_other_residual_tonnes": 383.84940000000006
+        },
+        {
+          "period": 2019,
+          "value": 4382.18,
+          "total_supply_tonnes": 4948.01599,
+          "gold_demand_excluding_otc_tonnes": 4382.18,
+          "otc_and_other_residual_tonnes": 565.8359899999996
+        },
+        {
+          "period": 2020,
+          "value": 3703.454,
+          "total_supply_tonnes": 4758.7224,
+          "gold_demand_excluding_otc_tonnes": 3703.454,
+          "otc_and_other_residual_tonnes": 1055.2683999999995
+        },
+        {
+          "period": 2021,
+          "value": 4051.542,
+          "total_supply_tonnes": 4769.9758,
+          "gold_demand_excluding_otc_tonnes": 4051.542,
+          "otc_and_other_residual_tonnes": 718.4338000000002
+        },
+        {
+          "period": 2022,
+          "value": 4738.679,
+          "total_supply_tonnes": 4837.1587,
+          "gold_demand_excluding_otc_tonnes": 4738.679,
+          "otc_and_other_residual_tonnes": 98.47969999999987
+        },
+        {
+          "period": 2023,
+          "value": 4526.008,
+          "total_supply_tonnes": 5008.0498,
+          "gold_demand_excluding_otc_tonnes": 4526.008,
+          "otc_and_other_residual_tonnes": 482.04179999999997
+        },
+        {
+          "period": 2024,
+          "value": 4643.1050000000005,
+          "total_supply_tonnes": 5059.738,
+          "gold_demand_excluding_otc_tonnes": 4643.1050000000005,
+          "otc_and_other_residual_tonnes": 416.6329999999998
+        },
+        {
+          "period": 2025,
+          "value": 5027.972000000001,
+          "total_supply_tonnes": 5172.7447,
+          "gold_demand_excluding_otc_tonnes": 5027.972000000001,
+          "otc_and_other_residual_tonnes": 144.77269999999953
+        }
+      ],
+      "quarterly_observations": [
+        {
+          "period": "Q3 '23",
+          "value": 1190.8815,
+          "total_supply_tonnes": 1263.8891,
+          "gold_demand_excluding_otc_tonnes": 1190.8815,
+          "otc_and_other_residual_tonnes": 73.00760000000014
+        },
+        {
+          "period": "Q4 '23",
+          "value": 1148.9129,
+          "total_supply_tonnes": 1303.2666,
+          "gold_demand_excluding_otc_tonnes": 1148.9129,
+          "otc_and_other_residual_tonnes": 154.3536999999999
+        },
+        {
+          "period": "Q1 '24",
+          "value": 1143.357,
+          "total_supply_tonnes": 1203.62838,
+          "gold_demand_excluding_otc_tonnes": 1143.357,
+          "otc_and_other_residual_tonnes": 60.271380000000136
+        },
+        {
+          "period": "Q2 '24",
+          "value": 980.4619,
+          "total_supply_tonnes": 1241.5519,
+          "gold_demand_excluding_otc_tonnes": 980.4619,
+          "otc_and_other_residual_tonnes": 261.0899999999999
+        },
+        {
+          "period": "Q3 '24",
+          "value": 1197.7851,
+          "total_supply_tonnes": 1304.737,
+          "gold_demand_excluding_otc_tonnes": 1197.7851,
+          "otc_and_other_residual_tonnes": 106.95190000000002
+        },
+        {
+          "period": "Q4 '24",
+          "value": 1321.5051,
+          "total_supply_tonnes": 1309.8237,
+          "gold_demand_excluding_otc_tonnes": 1321.5051,
+          "otc_and_other_residual_tonnes": -11.681400000000167
+        },
+        {
+          "period": "Q1 '25",
+          "value": 1315.375,
+          "total_supply_tonnes": 1201.4102599999999,
+          "gold_demand_excluding_otc_tonnes": 1315.375,
+          "otc_and_other_residual_tonnes": -113.96474000000012
+        },
+        {
+          "period": "Q2 '25",
+          "value": 1097.4383,
+          "total_supply_tonnes": 1268.5819999999999,
+          "gold_demand_excluding_otc_tonnes": 1097.4383,
+          "otc_and_other_residual_tonnes": 171.14369999999985
+        },
+        {
+          "period": "Q3 '25",
+          "value": 1282.0914,
+          "total_supply_tonnes": 1370.6004169999999,
+          "gold_demand_excluding_otc_tonnes": 1282.0914,
+          "otc_and_other_residual_tonnes": 88.50901699999986
+        },
+        {
+          "period": "Q4 '25",
+          "value": 1333.0652,
+          "total_supply_tonnes": 1332.156,
+          "gold_demand_excluding_otc_tonnes": 1333.0652,
+          "otc_and_other_residual_tonnes": -0.9092000000000553
+        },
+        {
+          "period": "Q1 '26",
+          "value": 1009.3905,
+          "total_supply_tonnes": 1253.066,
+          "gold_demand_excluding_otc_tonnes": 1009.3905,
+          "otc_and_other_residual_tonnes": 243.67550000000006
+        },
+        {
+          "period": "Q2 '26",
+          "value": 941.7916,
+          "total_supply_tonnes": 1268.892,
+          "gold_demand_excluding_otc_tonnes": 941.7916,
+          "otc_and_other_residual_tonnes": 327.10040000000004
+        }
+      ],
+      "component_series": {
+        "Supply_Annually": [
+          {
+            "name": "Mine production",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": 2010,
+                "value": 2754.45
+              },
+              {
+                "period": 2011,
+                "value": 2876.86
+              },
+              {
+                "period": 2012,
+                "value": 2957.2
+              },
+              {
+                "period": 2013,
+                "value": 3178.43
+              },
+              {
+                "period": 2014,
+                "value": 3284.16
+              },
+              {
+                "period": 2015,
+                "value": 3367.55
+              },
+              {
+                "period": 2016,
+                "value": 3564.44
+              },
+              {
+                "period": 2017,
+                "value": 3653.07
+              },
+              {
+                "period": 2018,
+                "value": 3726.47
+              },
+              {
+                "period": 2019,
+                "value": 3666.2
+              },
+              {
+                "period": 2020,
+                "value": 3502.25
+              },
+              {
+                "period": 2021,
+                "value": 3622.46
+              },
+              {
+                "period": 2022,
+                "value": 3710.17
+              },
+              {
+                "period": 2023,
+                "value": 3707.6
+              },
+              {
+                "period": 2024,
+                "value": 3750.83
+              },
+              {
+                "period": 2025,
+                "value": 3822.88
+              }
+            ]
+          },
+          {
+            "name": "Net producer hedging",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": 2010,
+                "value": -108.808
+              },
+              {
+                "period": 2011,
+                "value": 22.5255
+              },
+              {
+                "period": 2012,
+                "value": -45.3154
+              },
+              {
+                "period": 2013,
+                "value": -27.9394
+              },
+              {
+                "period": 2014,
+                "value": 104.907
+              },
+              {
+                "period": 2015,
+                "value": 12.8919
+              },
+              {
+                "period": 2016,
+                "value": 37.6343
+              },
+              {
+                "period": 2017,
+                "value": -25.5201
+              },
+              {
+                "period": 2018,
+                "value": -11.6376
+              },
+              {
+                "period": 2019,
+                "value": 6.15599
+              },
+              {
+                "period": 2020,
+                "value": -36.5876
+              },
+              {
+                "period": 2021,
+                "value": 11.7558
+              },
+              {
+                "period": 2022,
+                "value": -9.1113
+              },
+              {
+                "period": 2023,
+                "value": 66.8298
+              },
+              {
+                "period": 2024,
+                "value": -56.392
+              },
+              {
+                "period": 2025,
+                "value": -53.9253
+              }
+            ]
+          },
+          {
+            "name": "Recycled gold",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": 2010,
+                "value": 1671.16
+              },
+              {
+                "period": 2011,
+                "value": 1626.33
+              },
+              {
+                "period": 2012,
+                "value": 1636.76
+              },
+              {
+                "period": 2013,
+                "value": 1195.31
+              },
+              {
+                "period": 2014,
+                "value": 1129.59
+              },
+              {
+                "period": 2015,
+                "value": 1067.07
+              },
+              {
+                "period": 2016,
+                "value": 1232.14
+              },
+              {
+                "period": 2017,
+                "value": 1112.39
+              },
+              {
+                "period": 2018,
+                "value": 1131.7
+              },
+              {
+                "period": 2019,
+                "value": 1275.66
+              },
+              {
+                "period": 2020,
+                "value": 1293.06
+              },
+              {
+                "period": 2021,
+                "value": 1135.76
+              },
+              {
+                "period": 2022,
+                "value": 1136.1
+              },
+              {
+                "period": 2023,
+                "value": 1233.62
+              },
+              {
+                "period": 2024,
+                "value": 1365.3
+              },
+              {
+                "period": 2025,
+                "value": 1403.79
+              }
+            ]
+          },
+          {
+            "name": "LBMA",
+            "unit": "USD per troy ounce",
+            "observations": [
+              {
+                "period": 2010,
+                "value": 1224.5
+              },
+              {
+                "period": 2011,
+                "value": 1571.5
+              },
+              {
+                "period": 2012,
+                "value": 1669.0
+              },
+              {
+                "period": 2013,
+                "value": 1411.2
+              },
+              {
+                "period": 2014,
+                "value": 1266.4
+              },
+              {
+                "period": 2015,
+                "value": 1160.1
+              },
+              {
+                "period": 2016,
+                "value": 1250.8
+              },
+              {
+                "period": 2017,
+                "value": 1257.1
+              },
+              {
+                "period": 2018,
+                "value": 1268.5
+              },
+              {
+                "period": 2019,
+                "value": 1392.6
+              },
+              {
+                "period": 2020,
+                "value": 1769.6
+              },
+              {
+                "period": 2021,
+                "value": 1798.6
+              },
+              {
+                "period": 2022,
+                "value": 1800.1
+              },
+              {
+                "period": 2023,
+                "value": 1940.5
+              },
+              {
+                "period": 2024,
+                "value": 2386.2
+              },
+              {
+                "period": 2025,
+                "value": 3431.5
+              }
+            ]
+          }
+        ],
+        "Supply_Quarterly": [
+          {
+            "name": "Mine production",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": "Q1 '10",
+                "value": 631.997
+              },
+              {
+                "period": "Q2 '10",
+                "value": 674.595
+              },
+              {
+                "period": "Q3 '10",
+                "value": 729.699
+              },
+              {
+                "period": "Q4 '10",
+                "value": 718.164
+              },
+              {
+                "period": "Q1 '11",
+                "value": 667.555
+              },
+              {
+                "period": "Q2 '11",
+                "value": 719.682
+              },
+              {
+                "period": "Q3 '11",
+                "value": 752.678
+              },
+              {
+                "period": "Q4 '11",
+                "value": 736.948
+              },
+              {
+                "period": "Q1 '12",
+                "value": 685.841
+              },
+              {
+                "period": "Q2 '12",
+                "value": 729.458
+              },
+              {
+                "period": "Q3 '12",
+                "value": 769.494
+              },
+              {
+                "period": "Q4 '12",
+                "value": 772.407
+              },
+              {
+                "period": "Q1 '13",
+                "value": 723.207
+              },
+              {
+                "period": "Q2 '13",
+                "value": 772.924
+              },
+              {
+                "period": "Q3 '13",
+                "value": 841.804
+              },
+              {
+                "period": "Q4 '13",
+                "value": 840.497
+              },
+              {
+                "period": "Q1 '14",
+                "value": 752.516
+              },
+              {
+                "period": "Q2 '14",
+                "value": 795.732
+              },
+              {
+                "period": "Q3 '14",
+                "value": 865.832
+              },
+              {
+                "period": "Q4 '14",
+                "value": 870.077
+              },
+              {
+                "period": "Q1 '15",
+                "value": 789.241
+              },
+              {
+                "period": "Q2 '15",
+                "value": 839.813
+              },
+              {
+                "period": "Q3 '15",
+                "value": 868.997
+              },
+              {
+                "period": "Q4 '15",
+                "value": 869.496
+              },
+              {
+                "period": "Q1 '16",
+                "value": 868.205
+              },
+              {
+                "period": "Q2 '16",
+                "value": 873.693
+              },
+              {
+                "period": "Q3 '16",
+                "value": 894.892
+              },
+              {
+                "period": "Q4 '16",
+                "value": 927.653
+              },
+              {
+                "period": "Q1 '17",
+                "value": 849.613
+              },
+              {
+                "period": "Q2 '17",
+                "value": 903.321
+              },
+              {
+                "period": "Q3 '17",
+                "value": 943.893
+              },
+              {
+                "period": "Q4 '17",
+                "value": 956.242
+              },
+              {
+                "period": "Q1 '18",
+                "value": 869.123
+              },
+              {
+                "period": "Q2 '18",
+                "value": 916.725
+              },
+              {
+                "period": "Q3 '18",
+                "value": 972.725
+              },
+              {
+                "period": "Q4 '18",
+                "value": 967.895
+              },
+              {
+                "period": "Q1 '19",
+                "value": 861.705
+              },
+              {
+                "period": "Q2 '19",
+                "value": 895.814
+              },
+              {
+                "period": "Q3 '19",
+                "value": 950.313
+              },
+              {
+                "period": "Q4 '19",
+                "value": 958.368
+              },
+              {
+                "period": "Q1 '20",
+                "value": 843.201
+              },
+              {
+                "period": "Q2 '20",
+                "value": 797.033
+              },
+              {
+                "period": "Q3 '20",
+                "value": 928.292
+              },
+              {
+                "period": "Q4 '20",
+                "value": 933.725
+              },
+              {
+                "period": "Q1 '21",
+                "value": 842.368
+              },
+              {
+                "period": "Q2 '21",
+                "value": 885.24
+              },
+              {
+                "period": "Q3 '21",
+                "value": 941.862
+              },
+              {
+                "period": "Q4 '21",
+                "value": 952.993
+              },
+              {
+                "period": "Q1 '22",
+                "value": 858.036
+              },
+              {
+                "period": "Q2 '22",
+                "value": 911.053
+              },
+              {
+                "period": "Q3 '22",
+                "value": 971.958
+              },
+              {
+                "period": "Q4 '22",
+                "value": 969.125
+              },
+              {
+                "period": "Q1 '23",
+                "value": 870.01
+              },
+              {
+                "period": "Q2 '23",
+                "value": 914.975
+              },
+              {
+                "period": "Q3 '23",
+                "value": 951.203
+              },
+              {
+                "period": "Q4 '23",
+                "value": 971.413
+              },
+              {
+                "period": "Q1 '24",
+                "value": 864.214
+              },
+              {
+                "period": "Q2 '24",
+                "value": 928.375
+              },
+              {
+                "period": "Q3 '24",
+                "value": 987.315
+              },
+              {
+                "period": "Q4 '24",
+                "value": 970.926
+              },
+              {
+                "period": "Q1 '25",
+                "value": 860.478
+              },
+              {
+                "period": "Q2 '25",
+                "value": 947.693
+              },
+              {
+                "period": "Q3 '25",
+                "value": 1028.07
+              },
+              {
+                "period": "Q4 '25",
+                "value": 986.642
+              },
+              {
+                "period": "Q1 '26",
+                "value": 901.344
+              },
+              {
+                "period": "Q2 '26",
+                "value": 965.579
+              }
+            ]
+          },
+          {
+            "name": "Net producer hedging",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": "Q1 '10",
+                "value": -11.739
+              },
+              {
+                "period": "Q2 '10",
+                "value": 14.8216
+              },
+              {
+                "period": "Q3 '10",
+                "value": -55.9527
+              },
+              {
+                "period": "Q4 '10",
+                "value": -55.9382
+              },
+              {
+                "period": "Q1 '11",
+                "value": 9.87287
+              },
+              {
+                "period": "Q2 '11",
+                "value": 18.4286
+              },
+              {
+                "period": "Q3 '11",
+                "value": 5.01984
+              },
+              {
+                "period": "Q4 '11",
+                "value": -10.7958
+              },
+              {
+                "period": "Q1 '12",
+                "value": -0.381719
+              },
+              {
+                "period": "Q2 '12",
+                "value": -10.4515
+              },
+              {
+                "period": "Q3 '12",
+                "value": 1.25535
+              },
+              {
+                "period": "Q4 '12",
+                "value": -35.7375
+              },
+              {
+                "period": "Q1 '13",
+                "value": -5.42098
+              },
+              {
+                "period": "Q2 '13",
+                "value": -5.81877
+              },
+              {
+                "period": "Q3 '13",
+                "value": -2.10897
+              },
+              {
+                "period": "Q4 '13",
+                "value": -14.5907
+              },
+              {
+                "period": "Q1 '14",
+                "value": 12.3685
+              },
+              {
+                "period": "Q2 '14",
+                "value": 50.265
+              },
+              {
+                "period": "Q3 '14",
+                "value": -8.10679
+              },
+              {
+                "period": "Q4 '14",
+                "value": 50.3806
+              },
+              {
+                "period": "Q1 '15",
+                "value": -2.91782
+              },
+              {
+                "period": "Q2 '15",
+                "value": -15.0664
+              },
+              {
+                "period": "Q3 '15",
+                "value": 14.2032
+              },
+              {
+                "period": "Q4 '15",
+                "value": 16.673
+              },
+              {
+                "period": "Q1 '16",
+                "value": 56.0674
+              },
+              {
+                "period": "Q2 '16",
+                "value": 23.8194
+              },
+              {
+                "period": "Q3 '16",
+                "value": -17.8219
+              },
+              {
+                "period": "Q4 '16",
+                "value": -24.4306
+              },
+              {
+                "period": "Q1 '17",
+                "value": -15.5793
+              },
+              {
+                "period": "Q2 '17",
+                "value": -8.52013
+              },
+              {
+                "period": "Q3 '17",
+                "value": 7.91454
+              },
+              {
+                "period": "Q4 '17",
+                "value": -9.33513
+              },
+              {
+                "period": "Q1 '18",
+                "value": 37.5212
+              },
+              {
+                "period": "Q2 '18",
+                "value": -37.6794
+              },
+              {
+                "period": "Q3 '18",
+                "value": -24.1022
+              },
+              {
+                "period": "Q4 '18",
+                "value": 12.6228
+              },
+              {
+                "period": "Q1 '19",
+                "value": -7.00981
+              },
+              {
+                "period": "Q2 '19",
+                "value": 50.9059
+              },
+              {
+                "period": "Q3 '19",
+                "value": -4.44601
+              },
+              {
+                "period": "Q4 '19",
+                "value": -33.2941
+              },
+              {
+                "period": "Q1 '20",
+                "value": 40.4195
+              },
+              {
+                "period": "Q2 '20",
+                "value": -32.907
+              },
+              {
+                "period": "Q3 '20",
+                "value": -21.8769
+              },
+              {
+                "period": "Q4 '20",
+                "value": -22.2232
+              },
+              {
+                "period": "Q1 '21",
+                "value": 4.83789
+              },
+              {
+                "period": "Q2 '21",
+                "value": -16.1971
+              },
+              {
+                "period": "Q3 '21",
+                "value": -11.8154
+              },
+              {
+                "period": "Q4 '21",
+                "value": 34.9304
+              },
+              {
+                "period": "Q1 '22",
+                "value": 25.0422
+              },
+              {
+                "period": "Q2 '22",
+                "value": 1.95386
+              },
+              {
+                "period": "Q3 '22",
+                "value": -21.7654
+              },
+              {
+                "period": "Q4 '22",
+                "value": -14.3419
+              },
+              {
+                "period": "Q1 '23",
+                "value": 39.042
+              },
+              {
+                "period": "Q2 '23",
+                "value": -16.1859
+              },
+              {
+                "period": "Q3 '23",
+                "value": 23.1941
+              },
+              {
+                "period": "Q4 '23",
+                "value": 20.7796
+              },
+              {
+                "period": "Q1 '24",
+                "value": -9.40162
+              },
+              {
+                "period": "Q2 '24",
+                "value": -21.0571
+              },
+              {
+                "period": "Q3 '24",
+                "value": -7.128
+              },
+              {
+                "period": "Q4 '24",
+                "value": -18.8053
+              },
+              {
+                "period": "Q1 '25",
+                "value": -7.66074
+              },
+              {
+                "period": "Q2 '25",
+                "value": -25.814
+              },
+              {
+                "period": "Q3 '25",
+                "value": -0.213583
+              },
+              {
+                "period": "Q4 '25",
+                "value": -20.237
+              },
+              {
+                "period": "Q1 '26",
+                "value": -22.084
+              },
+              {
+                "period": "Q2 '26",
+                "value": -22.781
+              }
+            ]
+          },
+          {
+            "name": "Recycled gold",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": "Q1 '10",
+                "value": 376.285
+              },
+              {
+                "period": "Q2 '10",
+                "value": 455.234
+              },
+              {
+                "period": "Q3 '10",
+                "value": 382.247
+              },
+              {
+                "period": "Q4 '10",
+                "value": 457.398
+              },
+              {
+                "period": "Q1 '11",
+                "value": 356.976
+              },
+              {
+                "period": "Q2 '11",
+                "value": 402.823
+              },
+              {
+                "period": "Q3 '11",
+                "value": 454.36
+              },
+              {
+                "period": "Q4 '11",
+                "value": 412.172
+              },
+              {
+                "period": "Q1 '12",
+                "value": 400.952
+              },
+              {
+                "period": "Q2 '12",
+                "value": 400.793
+              },
+              {
+                "period": "Q3 '12",
+                "value": 443.856
+              },
+              {
+                "period": "Q4 '12",
+                "value": 391.162
+              },
+              {
+                "period": "Q1 '13",
+                "value": 341.757
+              },
+              {
+                "period": "Q2 '13",
+                "value": 271.379
+              },
+              {
+                "period": "Q3 '13",
+                "value": 299.739
+              },
+              {
+                "period": "Q4 '13",
+                "value": 282.433
+              },
+              {
+                "period": "Q1 '14",
+                "value": 358.725
+              },
+              {
+                "period": "Q2 '14",
+                "value": 260.675
+              },
+              {
+                "period": "Q3 '14",
+                "value": 254.141
+              },
+              {
+                "period": "Q4 '14",
+                "value": 256.048
+              },
+              {
+                "period": "Q1 '15",
+                "value": 337.501
+              },
+              {
+                "period": "Q2 '15",
+                "value": 253.627
+              },
+              {
+                "period": "Q3 '15",
+                "value": 248.823
+              },
+              {
+                "period": "Q4 '15",
+                "value": 227.123
+              },
+              {
+                "period": "Q1 '16",
+                "value": 341.706
+              },
+              {
+                "period": "Q2 '16",
+                "value": 327.861
+              },
+              {
+                "period": "Q3 '16",
+                "value": 318.686
+              },
+              {
+                "period": "Q4 '16",
+                "value": 243.89
+              },
+              {
+                "period": "Q1 '17",
+                "value": 273.248
+              },
+              {
+                "period": "Q2 '17",
+                "value": 270.252
+              },
+              {
+                "period": "Q3 '17",
+                "value": 303.508
+              },
+              {
+                "period": "Q4 '17",
+                "value": 265.386
+              },
+              {
+                "period": "Q1 '18",
+                "value": 265.468
+              },
+              {
+                "period": "Q2 '18",
+                "value": 280.092
+              },
+              {
+                "period": "Q3 '18",
+                "value": 309.056
+              },
+              {
+                "period": "Q4 '18",
+                "value": 277.081
+              },
+              {
+                "period": "Q1 '19",
+                "value": 281.876
+              },
+              {
+                "period": "Q2 '19",
+                "value": 305.663
+              },
+              {
+                "period": "Q3 '19",
+                "value": 355.761
+              },
+              {
+                "period": "Q4 '19",
+                "value": 332.357
+              },
+              {
+                "period": "Q1 '20",
+                "value": 301.003
+              },
+              {
+                "period": "Q2 '20",
+                "value": 285.195
+              },
+              {
+                "period": "Q3 '20",
+                "value": 377.956
+              },
+              {
+                "period": "Q4 '20",
+                "value": 328.901
+              },
+              {
+                "period": "Q1 '21",
+                "value": 269.698
+              },
+              {
+                "period": "Q2 '21",
+                "value": 278.088
+              },
+              {
+                "period": "Q3 '21",
+                "value": 292.878
+              },
+              {
+                "period": "Q4 '21",
+                "value": 295.095
+              },
+              {
+                "period": "Q1 '22",
+                "value": 294.241
+              },
+              {
+                "period": "Q2 '22",
+                "value": 284.125
+              },
+              {
+                "period": "Q3 '22",
+                "value": 267.86
+              },
+              {
+                "period": "Q4 '22",
+                "value": 289.871
+              },
+              {
+                "period": "Q1 '23",
+                "value": 309.196
+              },
+              {
+                "period": "Q2 '23",
+                "value": 323.86
+              },
+              {
+                "period": "Q3 '23",
+                "value": 289.492
+              },
+              {
+                "period": "Q4 '23",
+                "value": 311.074
+              },
+              {
+                "period": "Q1 '24",
+                "value": 348.816
+              },
+              {
+                "period": "Q2 '24",
+                "value": 334.234
+              },
+              {
+                "period": "Q3 '24",
+                "value": 324.55
+              },
+              {
+                "period": "Q4 '24",
+                "value": 357.703
+              },
+              {
+                "period": "Q1 '25",
+                "value": 348.593
+              },
+              {
+                "period": "Q2 '25",
+                "value": 346.703
+              },
+              {
+                "period": "Q3 '25",
+                "value": 342.744
+              },
+              {
+                "period": "Q4 '25",
+                "value": 365.751
+              },
+              {
+                "period": "Q1 '26",
+                "value": 373.806
+              },
+              {
+                "period": "Q2 '26",
+                "value": 326.094
+              }
+            ]
+          },
+          {
+            "name": "LBMA",
+            "unit": "USD per troy ounce",
+            "observations": [
+              {
+                "period": "Q1 '10",
+                "value": 1109.1
+              },
+              {
+                "period": "Q2 '10",
+                "value": 1196.7
+              },
+              {
+                "period": "Q3 '10",
+                "value": 1226.8
+              },
+              {
+                "period": "Q4 '10",
+                "value": 1366.8
+              },
+              {
+                "period": "Q1 '11",
+                "value": 1386.3
+              },
+              {
+                "period": "Q2 '11",
+                "value": 1506.1
+              },
+              {
+                "period": "Q3 '11",
+                "value": 1702.1
+              },
+              {
+                "period": "Q4 '11",
+                "value": 1688.0
+              },
+              {
+                "period": "Q1 '12",
+                "value": 1690.6
+              },
+              {
+                "period": "Q2 '12",
+                "value": 1609.5
+              },
+              {
+                "period": "Q3 '12",
+                "value": 1652.0
+              },
+              {
+                "period": "Q4 '12",
+                "value": 1721.8
+              },
+              {
+                "period": "Q1 '13",
+                "value": 1631.8
+              },
+              {
+                "period": "Q2 '13",
+                "value": 1414.8
+              },
+              {
+                "period": "Q3 '13",
+                "value": 1326.3
+              },
+              {
+                "period": "Q4 '13",
+                "value": 1276.2
+              },
+              {
+                "period": "Q1 '14",
+                "value": 1293.1
+              },
+              {
+                "period": "Q2 '14",
+                "value": 1288.4
+              },
+              {
+                "period": "Q3 '14",
+                "value": 1281.9
+              },
+              {
+                "period": "Q4 '14",
+                "value": 1201.4
+              },
+              {
+                "period": "Q1 '15",
+                "value": 1218.5
+              },
+              {
+                "period": "Q2 '15",
+                "value": 1192.3
+              },
+              {
+                "period": "Q3 '15",
+                "value": 1124.3
+              },
+              {
+                "period": "Q4 '15",
+                "value": 1106.5
+              },
+              {
+                "period": "Q1 '16",
+                "value": 1182.6
+              },
+              {
+                "period": "Q2 '16",
+                "value": 1259.6
+              },
+              {
+                "period": "Q3 '16",
+                "value": 1334.8
+              },
+              {
+                "period": "Q4 '16",
+                "value": 1221.6
+              },
+              {
+                "period": "Q1 '17",
+                "value": 1219.5
+              },
+              {
+                "period": "Q2 '17",
+                "value": 1256.6
+              },
+              {
+                "period": "Q3 '17",
+                "value": 1277.9
+              },
+              {
+                "period": "Q4 '17",
+                "value": 1275.4
+              },
+              {
+                "period": "Q1 '18",
+                "value": 1329.3
+              },
+              {
+                "period": "Q2 '18",
+                "value": 1306.0
+              },
+              {
+                "period": "Q3 '18",
+                "value": 1213.2
+              },
+              {
+                "period": "Q4 '18",
+                "value": 1226.3
+              },
+              {
+                "period": "Q1 '19",
+                "value": 1303.8
+              },
+              {
+                "period": "Q2 '19",
+                "value": 1309.4
+              },
+              {
+                "period": "Q3 '19",
+                "value": 1472.5
+              },
+              {
+                "period": "Q4 '19",
+                "value": 1481.0
+              },
+              {
+                "period": "Q1 '20",
+                "value": 1582.8
+              },
+              {
+                "period": "Q2 '20",
+                "value": 1711.1
+              },
+              {
+                "period": "Q3 '20",
+                "value": 1908.6
+              },
+              {
+                "period": "Q4 '20",
+                "value": 1874.2
+              },
+              {
+                "period": "Q1 '21",
+                "value": 1794.0
+              },
+              {
+                "period": "Q2 '21",
+                "value": 1816.5
+              },
+              {
+                "period": "Q3 '21",
+                "value": 1789.5
+              },
+              {
+                "period": "Q4 '21",
+                "value": 1795.3
+              },
+              {
+                "period": "Q1 '22",
+                "value": 1877.2
+              },
+              {
+                "period": "Q2 '22",
+                "value": 1870.6
+              },
+              {
+                "period": "Q3 '22",
+                "value": 1728.9
+              },
+              {
+                "period": "Q4 '22",
+                "value": 1725.8
+              },
+              {
+                "period": "Q1 '23",
+                "value": 1889.9
+              },
+              {
+                "period": "Q2 '23",
+                "value": 1975.9
+              },
+              {
+                "period": "Q3 '23",
+                "value": 1928.5
+              },
+              {
+                "period": "Q4 '23",
+                "value": 1971.5
+              },
+              {
+                "period": "Q1 '24",
+                "value": 2069.8
+              },
+              {
+                "period": "Q2 '24",
+                "value": 2338.2
+              },
+              {
+                "period": "Q3 '24",
+                "value": 2474.3
+              },
+              {
+                "period": "Q4 '24",
+                "value": 2663.4
+              },
+              {
+                "period": "Q1 '25",
+                "value": 2859.6
+              },
+              {
+                "period": "Q2 '25",
+                "value": 3280.4
+              },
+              {
+                "period": "Q3 '25",
+                "value": 3456.5
+              },
+              {
+                "period": "Q4 '25",
+                "value": 4135.2
+              },
+              {
+                "period": "Q1 '26",
+                "value": 4872.9
+              },
+              {
+                "period": "Q2 '26",
+                "value": 4506.3
+              }
+            ]
+          }
+        ],
+        "Demand_Annually": [
+          {
+            "name": "Jewellery consumption",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": 2010,
+                "value": 2057.11
+              },
+              {
+                "period": 2011,
+                "value": 2103.84
+              },
+              {
+                "period": 2012,
+                "value": 2156.12
+              },
+              {
+                "period": 2013,
+                "value": 2724.39
+              },
+              {
+                "period": 2014,
+                "value": 2530.44
+              },
+              {
+                "period": 2015,
+                "value": 2459.49
+              },
+              {
+                "period": 2016,
+                "value": 2108.25
+              },
+              {
+                "period": 2017,
+                "value": 2250.49
+              },
+              {
+                "period": 2018,
+                "value": 2263.37
+              },
+              {
+                "period": 2019,
+                "value": 2141.81
+              },
+              {
+                "period": 2020,
+                "value": 1405.27
+              },
+              {
+                "period": 2021,
+                "value": 2175.47
+              },
+              {
+                "period": 2022,
+                "value": 2093.83
+              },
+              {
+                "period": 2023,
+                "value": 2109.4
+              },
+              {
+                "period": 2024,
+                "value": 1887.42
+              },
+              {
+                "period": 2025,
+                "value": 1534.32
+              }
+            ]
+          },
+          {
+            "name": "Jewellery inventory",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": 2010,
+                "value": 31.4643
+              },
+              {
+                "period": 2011,
+                "value": 29.6275
+              },
+              {
+                "period": 2012,
+                "value": 6.17895
+              },
+              {
+                "period": 2013,
+                "value": 44.1442
+              },
+              {
+                "period": 2014,
+                "value": 13.4654
+              },
+              {
+                "period": 2015,
+                "value": 19.8802
+              },
+              {
+                "period": 2016,
+                "value": -84.9465
+              },
+              {
+                "period": 2017,
+                "value": 16.8627
+              },
+              {
+                "period": 2018,
+                "value": 34.2872
+              },
+              {
+                "period": 2019,
+                "value": 20.5225
+              },
+              {
+                "period": 2020,
+                "value": -73.3781
+              },
+              {
+                "period": 2021,
+                "value": 77.0178
+              },
+              {
+                "period": 2022,
+                "value": 114.602
+              },
+              {
+                "period": 2023,
+                "value": 99.0256
+              },
+              {
+                "period": 2024,
+                "value": 137.787
+              },
+              {
+                "period": 2025,
+                "value": 113.358
+              }
+            ]
+          },
+          {
+            "name": "Jewellery fabrication",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": 2010,
+                "value": 2088.57
+              },
+              {
+                "period": 2011,
+                "value": 2133.47
+              },
+              {
+                "period": 2012,
+                "value": 2162.29
+              },
+              {
+                "period": 2013,
+                "value": 2768.53
+              },
+              {
+                "period": 2014,
+                "value": 2543.9
+              },
+              {
+                "period": 2015,
+                "value": 2479.37
+              },
+              {
+                "period": 2016,
+                "value": 2023.3
+              },
+              {
+                "period": 2017,
+                "value": 2267.35
+              },
+              {
+                "period": 2018,
+                "value": 2297.65
+              },
+              {
+                "period": 2019,
+                "value": 2162.33
+              },
+              {
+                "period": 2020,
+                "value": 1331.89
+              },
+              {
+                "period": 2021,
+                "value": 2252.49
+              },
+              {
+                "period": 2022,
+                "value": 2208.43
+              },
+              {
+                "period": 2023,
+                "value": 2208.43
+              },
+              {
+                "period": 2024,
+                "value": 2025.21
+              },
+              {
+                "period": 2025,
+                "value": 1647.67
+              }
+            ]
+          },
+          {
+            "name": "Technology",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": 2010,
+                "value": 467.016
+              },
+              {
+                "period": 2011,
+                "value": 437.836
+              },
+              {
+                "period": 2012,
+                "value": 390.438
+              },
+              {
+                "period": 2013,
+                "value": 362.699
+              },
+              {
+                "period": 2014,
+                "value": 355.051
+              },
+              {
+                "period": 2015,
+                "value": 337.991
+              },
+              {
+                "period": 2016,
+                "value": 329.235
+              },
+              {
+                "period": 2017,
+                "value": 339.391
+              },
+              {
+                "period": 2018,
+                "value": 341.674
+              },
+              {
+                "period": 2019,
+                "value": 332.637
+              },
+              {
+                "period": 2020,
+                "value": 308.949
+              },
+              {
+                "period": 2021,
+                "value": 337.12
+              },
+              {
+                "period": 2022,
+                "value": 314.739
+              },
+              {
+                "period": 2023,
+                "value": 305.11
+              },
+              {
+                "period": 2024,
+                "value": 326.185
+              },
+              {
+                "period": 2025,
+                "value": 322.873
+              }
+            ]
+          },
+          {
+            "name": "Electronics",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": 2010,
+                "value": 328.608
+              },
+              {
+                "period": 2011,
+                "value": 316.356
+              },
+              {
+                "period": 2012,
+                "value": 288.526
+              },
+              {
+                "period": 2013,
+                "value": 285.412
+              },
+              {
+                "period": 2014,
+                "value": 283.792
+              },
+              {
+                "period": 2015,
+                "value": 268.085
+              },
+              {
+                "period": 2016,
+                "value": 261.627
+              },
+              {
+                "period": 2017,
+                "value": 272.067
+              },
+              {
+                "period": 2018,
+                "value": 274.932
+              },
+              {
+                "period": 2019,
+                "value": 268.634
+              },
+              {
+                "period": 2020,
+                "value": 255.259
+              },
+              {
+                "period": 2021,
+                "value": 278.739
+              },
+              {
+                "period": 2022,
+                "value": 257.72
+              },
+              {
+                "period": 2023,
+                "value": 248.657
+              },
+              {
+                "period": 2024,
+                "value": 270.829
+              },
+              {
+                "period": 2025,
+                "value": 270.448
+              }
+            ]
+          },
+          {
+            "name": "Other industrial",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": 2010,
+                "value": 92.7961
+              },
+              {
+                "period": 2011,
+                "value": 85.3078
+              },
+              {
+                "period": 2012,
+                "value": 73.4911
+              },
+              {
+                "period": 2013,
+                "value": 54.4409
+              },
+              {
+                "period": 2014,
+                "value": 51.6252
+              },
+              {
+                "period": 2015,
+                "value": 51.3473
+              },
+              {
+                "period": 2016,
+                "value": 49.9827
+              },
+              {
+                "period": 2017,
+                "value": 50.982
+              },
+              {
+                "period": 2018,
+                "value": 51.4704
+              },
+              {
+                "period": 2019,
+                "value": 50.0723
+              },
+              {
+                "period": 2020,
+                "value": 41.8335
+              },
+              {
+                "period": 2021,
+                "value": 47.0274
+              },
+              {
+                "period": 2022,
+                "value": 46.7421
+              },
+              {
+                "period": 2023,
+                "value": 47.0509
+              },
+              {
+                "period": 2024,
+                "value": 46.4773
+              },
+              {
+                "period": 2025,
+                "value": 44.2086
+              }
+            ]
+          },
+          {
+            "name": "Dentistry",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": 2010,
+                "value": 45.6117
+              },
+              {
+                "period": 2011,
+                "value": 36.1729
+              },
+              {
+                "period": 2012,
+                "value": 28.4216
+              },
+              {
+                "period": 2013,
+                "value": 22.8466
+              },
+              {
+                "period": 2014,
+                "value": 19.6337
+              },
+              {
+                "period": 2015,
+                "value": 18.5582
+              },
+              {
+                "period": 2016,
+                "value": 17.6252
+              },
+              {
+                "period": 2017,
+                "value": 16.3417
+              },
+              {
+                "period": 2018,
+                "value": 15.2717
+              },
+              {
+                "period": 2019,
+                "value": 13.9298
+              },
+              {
+                "period": 2020,
+                "value": 11.8561
+              },
+              {
+                "period": 2021,
+                "value": 11.3531
+              },
+              {
+                "period": 2022,
+                "value": 10.2765
+              },
+              {
+                "period": 2023,
+                "value": 9.40222
+              },
+              {
+                "period": 2024,
+                "value": 8.87881
+              },
+              {
+                "period": 2025,
+                "value": 8.21647
+              }
+            ]
+          },
+          {
+            "name": "Investment",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": 2010,
+                "value": 1652.95
+              },
+              {
+                "period": 2011,
+                "value": 1779.67
+              },
+              {
+                "period": 2012,
+                "value": 1635.85
+              },
+              {
+                "period": 2013,
+                "value": 803.815
+              },
+              {
+                "period": 2014,
+                "value": 898.851
+              },
+              {
+                "period": 2015,
+                "value": 963.502
+              },
+              {
+                "period": 2016,
+                "value": 1622.09
+              },
+              {
+                "period": 2017,
+                "value": 1321.94
+              },
+              {
+                "period": 2018,
+                "value": 1167.13
+              },
+              {
+                "period": 2019,
+                "value": 1281.8
+              },
+              {
+                "period": 2020,
+                "value": 1807.67
+              },
+              {
+                "period": 2021,
+                "value": 1011.82
+              },
+              {
+                "period": 2022,
+                "value": 1135.5
+              },
+              {
+                "period": 2023,
+                "value": 961.658
+              },
+              {
+                "period": 2024,
+                "value": 1205.42
+              },
+              {
+                "period": 2025,
+                "value": 2209.26
+              }
+            ]
+          },
+          {
+            "name": "Total bc",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": 2010,
+                "value": 1246.11
+              },
+              {
+                "period": 2011,
+                "value": 1537.79
+              },
+              {
+                "period": 2012,
+                "value": 1343.32
+              },
+              {
+                "period": 2013,
+                "value": 1733.03
+              },
+              {
+                "period": 2014,
+                "value": 1061.11
+              },
+              {
+                "period": 2015,
+                "value": 1087.11
+              },
+              {
+                "period": 2016,
+                "value": 1079.0
+              },
+              {
+                "period": 2017,
+                "value": 1051.23
+              },
+              {
+                "period": 2018,
+                "value": 1096.89
+              },
+              {
+                "period": 2019,
+                "value": 878.197
+              },
+              {
+                "period": 2020,
+                "value": 915.124
+              },
+              {
+                "period": 2021,
+                "value": 1200.44
+              },
+              {
+                "period": 2022,
+                "value": 1243.76
+              },
+              {
+                "period": 2023,
+                "value": 1203.69
+              },
+              {
+                "period": 2024,
+                "value": 1208.54
+              },
+              {
+                "period": 2025,
+                "value": 1405.94
+              }
+            ]
+          },
+          {
+            "name": "Physical bar",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": 2010,
+                "value": 918.498
+              },
+              {
+                "period": 2011,
+                "value": 1141.67
+              },
+              {
+                "period": 2012,
+                "value": 985.014
+              },
+              {
+                "period": 2013,
+                "value": 1272.52
+              },
+              {
+                "period": 2014,
+                "value": 775.008
+              },
+              {
+                "period": 2015,
+                "value": 786.783
+              },
+              {
+                "period": 2016,
+                "value": 803.171
+              },
+              {
+                "period": 2017,
+                "value": 786.657
+              },
+              {
+                "period": 2018,
+                "value": 781.705
+              },
+              {
+                "period": 2019,
+                "value": 590.411
+              },
+              {
+                "period": 2020,
+                "value": 554.767
+              },
+              {
+                "period": 2021,
+                "value": 830.059
+              },
+              {
+                "period": 2022,
+                "value": 822.421
+              },
+              {
+                "period": 2023,
+                "value": 794.534
+              },
+              {
+                "period": 2024,
+                "value": 881.228
+              },
+              {
+                "period": 2025,
+                "value": 1098.28
+              }
+            ]
+          },
+          {
+            "name": "Official coin",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": 2010,
+                "value": 236.028
+              },
+              {
+                "period": 2011,
+                "value": 293.212
+              },
+              {
+                "period": 2012,
+                "value": 248.727
+              },
+              {
+                "period": 2013,
+                "value": 341.999
+              },
+              {
+                "period": 2014,
+                "value": 205.462
+              },
+              {
+                "period": 2015,
+                "value": 224.343
+              },
+              {
+                "period": 2016,
+                "value": 207.871
+              },
+              {
+                "period": 2017,
+                "value": 188.119
+              },
+              {
+                "period": 2018,
+                "value": 241.884
+              },
+              {
+                "period": 2019,
+                "value": 220.652
+              },
+              {
+                "period": 2020,
+                "value": 290.637
+              },
+              {
+                "period": 2021,
+                "value": 284.618
+              },
+              {
+                "period": 2022,
+                "value": 321.582
+              },
+              {
+                "period": 2023,
+                "value": 294.093
+              },
+              {
+                "period": 2024,
+                "value": 201.326
+              },
+              {
+                "period": 2025,
+                "value": 171.823
+              }
+            ]
+          },
+          {
+            "name": "Medals coin",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": 2010,
+                "value": 91.5887
+              },
+              {
+                "period": 2011,
+                "value": 102.913
+              },
+              {
+                "period": 2012,
+                "value": 109.576
+              },
+              {
+                "period": 2013,
+                "value": 118.511
+              },
+              {
+                "period": 2014,
+                "value": 80.6426
+              },
+              {
+                "period": 2015,
+                "value": 75.9828
+              },
+              {
+                "period": 2016,
+                "value": 67.961
+              },
+              {
+                "period": 2017,
+                "value": 76.4522
+              },
+              {
+                "period": 2018,
+                "value": 73.2994
+              },
+              {
+                "period": 2019,
+                "value": 67.1331
+              },
+              {
+                "period": 2020,
+                "value": 69.721
+              },
+              {
+                "period": 2021,
+                "value": 85.7623
+              },
+              {
+                "period": 2022,
+                "value": 99.7543
+              },
+              {
+                "period": 2023,
+                "value": 115.064
+              },
+              {
+                "period": 2024,
+                "value": 125.987
+              },
+              {
+                "period": 2025,
+                "value": 135.833
+              }
+            ]
+          },
+          {
+            "name": "Etfs",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": 2010,
+                "value": 406.835
+              },
+              {
+                "period": 2011,
+                "value": 241.881
+              },
+              {
+                "period": 2012,
+                "value": 292.535
+              },
+              {
+                "period": 2013,
+                "value": -929.22
+              },
+              {
+                "period": 2014,
+                "value": -162.262
+              },
+              {
+                "period": 2015,
+                "value": -123.606
+              },
+              {
+                "period": 2016,
+                "value": 543.083
+              },
+              {
+                "period": 2017,
+                "value": 270.715
+              },
+              {
+                "period": 2018,
+                "value": 70.2439
+              },
+              {
+                "period": 2019,
+                "value": 403.602
+              },
+              {
+                "period": 2020,
+                "value": 892.549
+              },
+              {
+                "period": 2021,
+                "value": -188.619
+              },
+              {
+                "period": 2022,
+                "value": -108.256
+              },
+              {
+                "period": 2023,
+                "value": -242.032
+              },
+              {
+                "period": 2024,
+                "value": -3.11957
+              },
+              {
+                "period": 2025,
+                "value": 803.317
+              }
+            ]
+          },
+          {
+            "name": "Central banks",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": 2010,
+                "value": 79.1505
+              },
+              {
+                "period": 2011,
+                "value": 480.786
+              },
+              {
+                "period": 2012,
+                "value": 569.183
+              },
+              {
+                "period": 2013,
+                "value": 629.45
+              },
+              {
+                "period": 2014,
+                "value": 601.132
+              },
+              {
+                "period": 2015,
+                "value": 579.55
+              },
+              {
+                "period": 2016,
+                "value": 394.86
+              },
+              {
+                "period": 2017,
+                "value": 378.556
+              },
+              {
+                "period": 2018,
+                "value": 656.229
+              },
+              {
+                "period": 2019,
+                "value": 605.413
+              },
+              {
+                "period": 2020,
+                "value": 254.945
+              },
+              {
+                "period": 2021,
+                "value": 450.112
+              },
+              {
+                "period": 2022,
+                "value": 1080.01
+              },
+              {
+                "period": 2023,
+                "value": 1050.81
+              },
+              {
+                "period": 2024,
+                "value": 1086.29
+              },
+              {
+                "period": 2025,
+                "value": 848.169
+              }
+            ]
+          },
+          {
+            "name": "LBMA",
+            "unit": "USD per troy ounce",
+            "observations": [
+              {
+                "period": 2010,
+                "value": 1224.5
+              },
+              {
+                "period": 2011,
+                "value": 1571.5
+              },
+              {
+                "period": 2012,
+                "value": 1669.0
+              },
+              {
+                "period": 2013,
+                "value": 1411.2
+              },
+              {
+                "period": 2014,
+                "value": 1266.4
+              },
+              {
+                "period": 2015,
+                "value": 1160.1
+              },
+              {
+                "period": 2016,
+                "value": 1250.8
+              },
+              {
+                "period": 2017,
+                "value": 1257.1
+              },
+              {
+                "period": 2018,
+                "value": 1268.5
+              },
+              {
+                "period": 2019,
+                "value": 1392.6
+              },
+              {
+                "period": 2020,
+                "value": 1769.6
+              },
+              {
+                "period": 2021,
+                "value": 1798.6
+              },
+              {
+                "period": 2022,
+                "value": 1800.1
+              },
+              {
+                "period": 2023,
+                "value": 1940.5
+              },
+              {
+                "period": 2024,
+                "value": 2386.2
+              },
+              {
+                "period": 2025,
+                "value": 3431.5
+              }
+            ]
+          }
+        ],
+        "Demand_Quarterly": [
+          {
+            "name": "Jewellery consumption",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": "Q1 '10",
+                "value": 535.015
+              },
+              {
+                "period": "Q2 '10",
+                "value": 422.79
+              },
+              {
+                "period": "Q3 '10",
+                "value": 523.048
+              },
+              {
+                "period": "Q4 '10",
+                "value": 576.254
+              },
+              {
+                "period": "Q1 '11",
+                "value": 579.918
+              },
+              {
+                "period": "Q2 '11",
+                "value": 522.758
+              },
+              {
+                "period": "Q3 '11",
+                "value": 483.92
+              },
+              {
+                "period": "Q4 '11",
+                "value": 517.248
+              },
+              {
+                "period": "Q1 '12",
+                "value": 540.54
+              },
+              {
+                "period": "Q2 '12",
+                "value": 499.544
+              },
+              {
+                "period": "Q3 '12",
+                "value": 518.87
+              },
+              {
+                "period": "Q4 '12",
+                "value": 597.161
+              },
+              {
+                "period": "Q1 '13",
+                "value": 616.224
+              },
+              {
+                "period": "Q2 '13",
+                "value": 832.858
+              },
+              {
+                "period": "Q3 '13",
+                "value": 647.556
+              },
+              {
+                "period": "Q4 '13",
+                "value": 627.748
+              },
+              {
+                "period": "Q1 '14",
+                "value": 625.596
+              },
+              {
+                "period": "Q2 '14",
+                "value": 602.976
+              },
+              {
+                "period": "Q3 '14",
+                "value": 607.84
+              },
+              {
+                "period": "Q4 '14",
+                "value": 694.024
+              },
+              {
+                "period": "Q1 '15",
+                "value": 615.349
+              },
+              {
+                "period": "Q2 '15",
+                "value": 532.844
+              },
+              {
+                "period": "Q3 '15",
+                "value": 641.004
+              },
+              {
+                "period": "Q4 '15",
+                "value": 670.298
+              },
+              {
+                "period": "Q1 '16",
+                "value": 492.715
+              },
+              {
+                "period": "Q2 '16",
+                "value": 464.161
+              },
+              {
+                "period": "Q3 '16",
+                "value": 508.859
+              },
+              {
+                "period": "Q4 '16",
+                "value": 642.51
+              },
+              {
+                "period": "Q1 '17",
+                "value": 532.074
+              },
+              {
+                "period": "Q2 '17",
+                "value": 536.772
+              },
+              {
+                "period": "Q3 '17",
+                "value": 516.317
+              },
+              {
+                "period": "Q4 '17",
+                "value": 665.327
+              },
+              {
+                "period": "Q1 '18",
+                "value": 533.018
+              },
+              {
+                "period": "Q2 '18",
+                "value": 528.527
+              },
+              {
+                "period": "Q3 '18",
+                "value": 549.336
+              },
+              {
+                "period": "Q4 '18",
+                "value": 652.486
+              },
+              {
+                "period": "Q1 '19",
+                "value": 540.004
+              },
+              {
+                "period": "Q2 '19",
+                "value": 539.341
+              },
+              {
+                "period": "Q3 '19",
+                "value": 470.236
+              },
+              {
+                "period": "Q4 '19",
+                "value": 592.229
+              },
+              {
+                "period": "Q1 '20",
+                "value": 312.67
+              },
+              {
+                "period": "Q2 '20",
+                "value": 249.63
+              },
+              {
+                "period": "Q3 '20",
+                "value": 331.288
+              },
+              {
+                "period": "Q4 '20",
+                "value": 511.682
+              },
+              {
+                "period": "Q1 '21",
+                "value": 519.633
+              },
+              {
+                "period": "Q2 '21",
+                "value": 450.492
+              },
+              {
+                "period": "Q3 '21",
+                "value": 481.535
+              },
+              {
+                "period": "Q4 '21",
+                "value": 723.81
+              },
+              {
+                "period": "Q1 '22",
+                "value": 477.137
+              },
+              {
+                "period": "Q2 '22",
+                "value": 464.903
+              },
+              {
+                "period": "Q3 '22",
+                "value": 527.005
+              },
+              {
+                "period": "Q4 '22",
+                "value": 624.787
+              },
+              {
+                "period": "Q1 '23",
+                "value": 488.734
+              },
+              {
+                "period": "Q2 '23",
+                "value": 483.388
+              },
+              {
+                "period": "Q3 '23",
+                "value": 518.26
+              },
+              {
+                "period": "Q4 '23",
+                "value": 619.022
+              },
+              {
+                "period": "Q1 '24",
+                "value": 483.642
+              },
+              {
+                "period": "Q2 '24",
+                "value": 395.734
+              },
+              {
+                "period": "Q3 '24",
+                "value": 460.073
+              },
+              {
+                "period": "Q4 '24",
+                "value": 547.976
+              },
+              {
+                "period": "Q1 '25",
+                "value": 388.525
+              },
+              {
+                "period": "Q2 '25",
+                "value": 335.329
+              },
+              {
+                "period": "Q3 '25",
+                "value": 375.643
+              },
+              {
+                "period": "Q4 '25",
+                "value": 434.819
+              },
+              {
+                "period": "Q1 '26",
+                "value": 294.243
+              },
+              {
+                "period": "Q2 '26",
+                "value": 278.238
+              }
+            ]
+          },
+          {
+            "name": "Jewellery inventory",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": "Q1 '10",
+                "value": 29.0597
+              },
+              {
+                "period": "Q2 '10",
+                "value": 9.96899
+              },
+              {
+                "period": "Q3 '10",
+                "value": 37.377
+              },
+              {
+                "period": "Q4 '10",
+                "value": -44.9414
+              },
+              {
+                "period": "Q1 '11",
+                "value": 30.1305
+              },
+              {
+                "period": "Q2 '11",
+                "value": 16.3193
+              },
+              {
+                "period": "Q3 '11",
+                "value": 26.5334
+              },
+              {
+                "period": "Q4 '11",
+                "value": -43.3557
+              },
+              {
+                "period": "Q1 '12",
+                "value": 19.5953
+              },
+              {
+                "period": "Q2 '12",
+                "value": -2.39753
+              },
+              {
+                "period": "Q3 '12",
+                "value": 32.5946
+              },
+              {
+                "period": "Q4 '12",
+                "value": -43.6134
+              },
+              {
+                "period": "Q1 '13",
+                "value": -3.00252
+              },
+              {
+                "period": "Q2 '13",
+                "value": -15.5223
+              },
+              {
+                "period": "Q3 '13",
+                "value": 49.8905
+              },
+              {
+                "period": "Q4 '13",
+                "value": 12.7785
+              },
+              {
+                "period": "Q1 '14",
+                "value": -10.2801
+              },
+              {
+                "period": "Q2 '14",
+                "value": 16.9268
+              },
+              {
+                "period": "Q3 '14",
+                "value": 43.3744
+              },
+              {
+                "period": "Q4 '14",
+                "value": -36.5557
+              },
+              {
+                "period": "Q1 '15",
+                "value": 8.10641
+              },
+              {
+                "period": "Q2 '15",
+                "value": 19.5004
+              },
+              {
+                "period": "Q3 '15",
+                "value": 32.0062
+              },
+              {
+                "period": "Q4 '15",
+                "value": -39.7328
+              },
+              {
+                "period": "Q1 '16",
+                "value": -8.51956
+              },
+              {
+                "period": "Q2 '16",
+                "value": -7.28178
+              },
+              {
+                "period": "Q3 '16",
+                "value": 7.62691
+              },
+              {
+                "period": "Q4 '16",
+                "value": -76.772
+              },
+              {
+                "period": "Q1 '17",
+                "value": 19.8216
+              },
+              {
+                "period": "Q2 '17",
+                "value": 14.6317
+              },
+              {
+                "period": "Q3 '17",
+                "value": 25.282
+              },
+              {
+                "period": "Q4 '17",
+                "value": -42.8727
+              },
+              {
+                "period": "Q1 '18",
+                "value": -0.484134
+              },
+              {
+                "period": "Q2 '18",
+                "value": 9.83133
+              },
+              {
+                "period": "Q3 '18",
+                "value": 39.9051
+              },
+              {
+                "period": "Q4 '18",
+                "value": -14.965
+              },
+              {
+                "period": "Q1 '19",
+                "value": 7.53991
+              },
+              {
+                "period": "Q2 '19",
+                "value": 21.2508
+              },
+              {
+                "period": "Q3 '19",
+                "value": 17.0419
+              },
+              {
+                "period": "Q4 '19",
+                "value": -25.3101
+              },
+              {
+                "period": "Q1 '20",
+                "value": 17.9952
+              },
+              {
+                "period": "Q2 '20",
+                "value": -48.4878
+              },
+              {
+                "period": "Q3 '20",
+                "value": -16.9745
+              },
+              {
+                "period": "Q4 '20",
+                "value": -25.9109
+              },
+              {
+                "period": "Q1 '21",
+                "value": 26.7774
+              },
+              {
+                "period": "Q2 '21",
+                "value": 14.635
+              },
+              {
+                "period": "Q3 '21",
+                "value": 38.571
+              },
+              {
+                "period": "Q4 '21",
+                "value": -2.96557
+              },
+              {
+                "period": "Q1 '22",
+                "value": 41.446
+              },
+              {
+                "period": "Q2 '22",
+                "value": 33.7153
+              },
+              {
+                "period": "Q3 '22",
+                "value": 59.1657
+              },
+              {
+                "period": "Q4 '22",
+                "value": -19.7247
+              },
+              {
+                "period": "Q1 '23",
+                "value": 46.6676
+              },
+              {
+                "period": "Q2 '23",
+                "value": 18.1345
+              },
+              {
+                "period": "Q3 '23",
+                "value": 66.4785
+              },
+              {
+                "period": "Q4 '23",
+                "value": -32.255
+              },
+              {
+                "period": "Q1 '24",
+                "value": 55.0523
+              },
+              {
+                "period": "Q2 '24",
+                "value": 20.8421
+              },
+              {
+                "period": "Q3 '24",
+                "value": 85.9895
+              },
+              {
+                "period": "Q4 '24",
+                "value": -24.0973
+              },
+              {
+                "period": "Q1 '25",
+                "value": 46.0364
+              },
+              {
+                "period": "Q2 '25",
+                "value": 18.86
+              },
+              {
+                "period": "Q3 '25",
+                "value": 44.3765
+              },
+              {
+                "period": "Q4 '25",
+                "value": 4.08467
+              },
+              {
+                "period": "Q1 '26",
+                "value": 37.8223
+              },
+              {
+                "period": "Q2 '26",
+                "value": 32.0918
+              }
+            ]
+          },
+          {
+            "name": "Jewellery fabrication",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": "Q1 '10",
+                "value": 564.074
+              },
+              {
+                "period": "Q2 '10",
+                "value": 432.759
+              },
+              {
+                "period": "Q3 '10",
+                "value": 560.425
+              },
+              {
+                "period": "Q4 '10",
+                "value": 531.313
+              },
+              {
+                "period": "Q1 '11",
+                "value": 610.049
+              },
+              {
+                "period": "Q2 '11",
+                "value": 539.078
+              },
+              {
+                "period": "Q3 '11",
+                "value": 510.453
+              },
+              {
+                "period": "Q4 '11",
+                "value": 473.893
+              },
+              {
+                "period": "Q1 '12",
+                "value": 560.135
+              },
+              {
+                "period": "Q2 '12",
+                "value": 497.146
+              },
+              {
+                "period": "Q3 '12",
+                "value": 551.465
+              },
+              {
+                "period": "Q4 '12",
+                "value": 553.548
+              },
+              {
+                "period": "Q1 '13",
+                "value": 613.221
+              },
+              {
+                "period": "Q2 '13",
+                "value": 817.336
+              },
+              {
+                "period": "Q3 '13",
+                "value": 697.447
+              },
+              {
+                "period": "Q4 '13",
+                "value": 640.526
+              },
+              {
+                "period": "Q1 '14",
+                "value": 615.316
+              },
+              {
+                "period": "Q2 '14",
+                "value": 619.903
+              },
+              {
+                "period": "Q3 '14",
+                "value": 651.214
+              },
+              {
+                "period": "Q4 '14",
+                "value": 657.469
+              },
+              {
+                "period": "Q1 '15",
+                "value": 623.455
+              },
+              {
+                "period": "Q2 '15",
+                "value": 552.344
+              },
+              {
+                "period": "Q3 '15",
+                "value": 673.01
+              },
+              {
+                "period": "Q4 '15",
+                "value": 630.565
+              },
+              {
+                "period": "Q1 '16",
+                "value": 484.195
+              },
+              {
+                "period": "Q2 '16",
+                "value": 456.88
+              },
+              {
+                "period": "Q3 '16",
+                "value": 516.486
+              },
+              {
+                "period": "Q4 '16",
+                "value": 565.738
+              },
+              {
+                "period": "Q1 '17",
+                "value": 551.896
+              },
+              {
+                "period": "Q2 '17",
+                "value": 551.403
+              },
+              {
+                "period": "Q3 '17",
+                "value": 541.599
+              },
+              {
+                "period": "Q4 '17",
+                "value": 622.454
+              },
+              {
+                "period": "Q1 '18",
+                "value": 532.533
+              },
+              {
+                "period": "Q2 '18",
+                "value": 538.359
+              },
+              {
+                "period": "Q3 '18",
+                "value": 589.241
+              },
+              {
+                "period": "Q4 '18",
+                "value": 637.521
+              },
+              {
+                "period": "Q1 '19",
+                "value": 547.543
+              },
+              {
+                "period": "Q2 '19",
+                "value": 560.592
+              },
+              {
+                "period": "Q3 '19",
+                "value": 487.278
+              },
+              {
+                "period": "Q4 '19",
+                "value": 566.919
+              },
+              {
+                "period": "Q1 '20",
+                "value": 330.665
+              },
+              {
+                "period": "Q2 '20",
+                "value": 201.142
+              },
+              {
+                "period": "Q3 '20",
+                "value": 314.313
+              },
+              {
+                "period": "Q4 '20",
+                "value": 485.771
+              },
+              {
+                "period": "Q1 '21",
+                "value": 546.41
+              },
+              {
+                "period": "Q2 '21",
+                "value": 465.127
+              },
+              {
+                "period": "Q3 '21",
+                "value": 520.106
+              },
+              {
+                "period": "Q4 '21",
+                "value": 720.844
+              },
+              {
+                "period": "Q1 '22",
+                "value": 518.583
+              },
+              {
+                "period": "Q2 '22",
+                "value": 498.618
+              },
+              {
+                "period": "Q3 '22",
+                "value": 586.171
+              },
+              {
+                "period": "Q4 '22",
+                "value": 605.062
+              },
+              {
+                "period": "Q1 '23",
+                "value": 535.402
+              },
+              {
+                "period": "Q2 '23",
+                "value": 501.523
+              },
+              {
+                "period": "Q3 '23",
+                "value": 584.738
+              },
+              {
+                "period": "Q4 '23",
+                "value": 586.767
+              },
+              {
+                "period": "Q1 '24",
+                "value": 538.694
+              },
+              {
+                "period": "Q2 '24",
+                "value": 416.576
+              },
+              {
+                "period": "Q3 '24",
+                "value": 546.062
+              },
+              {
+                "period": "Q4 '24",
+                "value": 523.878
+              },
+              {
+                "period": "Q1 '25",
+                "value": 434.561
+              },
+              {
+                "period": "Q2 '25",
+                "value": 354.189
+              },
+              {
+                "period": "Q3 '25",
+                "value": 420.02
+              },
+              {
+                "period": "Q4 '25",
+                "value": 438.903
+              },
+              {
+                "period": "Q1 '26",
+                "value": 332.065
+              },
+              {
+                "period": "Q2 '26",
+                "value": 310.33
+              }
+            ]
+          },
+          {
+            "name": "Technology",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": "Q1 '10",
+                "value": 115.847
+              },
+              {
+                "period": "Q2 '10",
+                "value": 116.557
+              },
+              {
+                "period": "Q3 '10",
+                "value": 119.836
+              },
+              {
+                "period": "Q4 '10",
+                "value": 114.776
+              },
+              {
+                "period": "Q1 '11",
+                "value": 112.853
+              },
+              {
+                "period": "Q2 '11",
+                "value": 114.778
+              },
+              {
+                "period": "Q3 '11",
+                "value": 111.574
+              },
+              {
+                "period": "Q4 '11",
+                "value": 98.6313
+              },
+              {
+                "period": "Q1 '12",
+                "value": 102.987
+              },
+              {
+                "period": "Q2 '12",
+                "value": 99.4598
+              },
+              {
+                "period": "Q3 '12",
+                "value": 97.452
+              },
+              {
+                "period": "Q4 '12",
+                "value": 90.5394
+              },
+              {
+                "period": "Q1 '13",
+                "value": 91.5702
+              },
+              {
+                "period": "Q2 '13",
+                "value": 94.6388
+              },
+              {
+                "period": "Q3 '13",
+                "value": 91.3409
+              },
+              {
+                "period": "Q4 '13",
+                "value": 85.1494
+              },
+              {
+                "period": "Q1 '14",
+                "value": 84.8322
+              },
+              {
+                "period": "Q2 '14",
+                "value": 88.1121
+              },
+              {
+                "period": "Q3 '14",
+                "value": 91.1883
+              },
+              {
+                "period": "Q4 '14",
+                "value": 90.9187
+              },
+              {
+                "period": "Q1 '15",
+                "value": 85.295
+              },
+              {
+                "period": "Q2 '15",
+                "value": 85.2775
+              },
+              {
+                "period": "Q3 '15",
+                "value": 84.4231
+              },
+              {
+                "period": "Q4 '15",
+                "value": 82.995
+              },
+              {
+                "period": "Q1 '16",
+                "value": 77.7839
+              },
+              {
+                "period": "Q2 '16",
+                "value": 81.5309
+              },
+              {
+                "period": "Q3 '16",
+                "value": 84.0188
+              },
+              {
+                "period": "Q4 '16",
+                "value": 85.9014
+              },
+              {
+                "period": "Q1 '17",
+                "value": 80.3501
+              },
+              {
+                "period": "Q2 '17",
+                "value": 83.008
+              },
+              {
+                "period": "Q3 '17",
+                "value": 85.8827
+              },
+              {
+                "period": "Q4 '17",
+                "value": 90.1498
+              },
+              {
+                "period": "Q1 '18",
+                "value": 83.5092
+              },
+              {
+                "period": "Q2 '18",
+                "value": 85.0423
+              },
+              {
+                "period": "Q3 '18",
+                "value": 87.1431
+              },
+              {
+                "period": "Q4 '18",
+                "value": 85.9795
+              },
+              {
+                "period": "Q1 '19",
+                "value": 81.4988
+              },
+              {
+                "period": "Q2 '19",
+                "value": 82.3466
+              },
+              {
+                "period": "Q3 '19",
+                "value": 83.7149
+              },
+              {
+                "period": "Q4 '19",
+                "value": 85.0762
+              },
+              {
+                "period": "Q1 '20",
+                "value": 74.1201
+              },
+              {
+                "period": "Q2 '20",
+                "value": 70.2618
+              },
+              {
+                "period": "Q3 '20",
+                "value": 78.8151
+              },
+              {
+                "period": "Q4 '20",
+                "value": 85.7516
+              },
+              {
+                "period": "Q1 '21",
+                "value": 82.686
+              },
+              {
+                "period": "Q2 '21",
+                "value": 81.5673
+              },
+              {
+                "period": "Q3 '21",
+                "value": 85.1788
+              },
+              {
+                "period": "Q4 '21",
+                "value": 87.6877
+              },
+              {
+                "period": "Q1 '22",
+                "value": 82.5998
+              },
+              {
+                "period": "Q2 '22",
+                "value": 79.5056
+              },
+              {
+                "period": "Q3 '22",
+                "value": 78.7729
+              },
+              {
+                "period": "Q4 '22",
+                "value": 73.8604
+              },
+              {
+                "period": "Q1 '23",
+                "value": 72.8306
+              },
+              {
+                "period": "Q2 '23",
+                "value": 72.7822
+              },
+              {
+                "period": "Q3 '23",
+                "value": 77.3055
+              },
+              {
+                "period": "Q4 '23",
+                "value": 82.1919
+              },
+              {
+                "period": "Q1 '24",
+                "value": 80.209
+              },
+              {
+                "period": "Q2 '24",
+                "value": 80.2299
+              },
+              {
+                "period": "Q3 '24",
+                "value": 82.9121
+              },
+              {
+                "period": "Q4 '24",
+                "value": 82.8341
+              },
+              {
+                "period": "Q1 '25",
+                "value": 80.439
+              },
+              {
+                "period": "Q2 '25",
+                "value": 78.6373
+              },
+              {
+                "period": "Q3 '25",
+                "value": 81.6904
+              },
+              {
+                "period": "Q4 '25",
+                "value": 82.1062
+              },
+              {
+                "period": "Q1 '26",
+                "value": 81.5992
+              },
+              {
+                "period": "Q2 '26",
+                "value": 80.3546
+              }
+            ]
+          },
+          {
+            "name": "Electronics",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": "Q1 '10",
+                "value": 79.9949
+              },
+              {
+                "period": "Q2 '10",
+                "value": 80.9333
+              },
+              {
+                "period": "Q3 '10",
+                "value": 86.3647
+              },
+              {
+                "period": "Q4 '10",
+                "value": 81.3152
+              },
+              {
+                "period": "Q1 '11",
+                "value": 80.1924
+              },
+              {
+                "period": "Q2 '11",
+                "value": 83.2838
+              },
+              {
+                "period": "Q3 '11",
+                "value": 81.4022
+              },
+              {
+                "period": "Q4 '11",
+                "value": 71.4773
+              },
+              {
+                "period": "Q1 '12",
+                "value": 74.8842
+              },
+              {
+                "period": "Q2 '12",
+                "value": 72.7112
+              },
+              {
+                "period": "Q3 '12",
+                "value": 72.9327
+              },
+              {
+                "period": "Q4 '12",
+                "value": 67.9976
+              },
+              {
+                "period": "Q1 '13",
+                "value": 70.5089
+              },
+              {
+                "period": "Q2 '13",
+                "value": 73.2124
+              },
+              {
+                "period": "Q3 '13",
+                "value": 73.3833
+              },
+              {
+                "period": "Q4 '13",
+                "value": 68.3072
+              },
+              {
+                "period": "Q1 '14",
+                "value": 67.2247
+              },
+              {
+                "period": "Q2 '14",
+                "value": 70.2304
+              },
+              {
+                "period": "Q3 '14",
+                "value": 73.2076
+              },
+              {
+                "period": "Q4 '14",
+                "value": 73.1298
+              },
+              {
+                "period": "Q1 '15",
+                "value": 67.8428
+              },
+              {
+                "period": "Q2 '15",
+                "value": 67.3017
+              },
+              {
+                "period": "Q3 '15",
+                "value": 66.9256
+              },
+              {
+                "period": "Q4 '15",
+                "value": 66.015
+              },
+              {
+                "period": "Q1 '16",
+                "value": 61.2845
+              },
+              {
+                "period": "Q2 '16",
+                "value": 64.4289
+              },
+              {
+                "period": "Q3 '16",
+                "value": 66.846
+              },
+              {
+                "period": "Q4 '16",
+                "value": 69.0676
+              },
+              {
+                "period": "Q1 '17",
+                "value": 63.8695
+              },
+              {
+                "period": "Q2 '17",
+                "value": 65.9285
+              },
+              {
+                "period": "Q3 '17",
+                "value": 68.9953
+              },
+              {
+                "period": "Q4 '17",
+                "value": 73.2736
+              },
+              {
+                "period": "Q1 '18",
+                "value": 66.9704
+              },
+              {
+                "period": "Q2 '18",
+                "value": 68.1465
+              },
+              {
+                "period": "Q3 '18",
+                "value": 70.4451
+              },
+              {
+                "period": "Q4 '18",
+                "value": 69.3699
+              },
+              {
+                "period": "Q1 '19",
+                "value": 65.0648
+              },
+              {
+                "period": "Q2 '19",
+                "value": 66.0408
+              },
+              {
+                "period": "Q3 '19",
+                "value": 68.0698
+              },
+              {
+                "period": "Q4 '19",
+                "value": 69.4588
+              },
+              {
+                "period": "Q1 '20",
+                "value": 60.0027
+              },
+              {
+                "period": "Q2 '20",
+                "value": 59.5057
+              },
+              {
+                "period": "Q3 '20",
+                "value": 64.8452
+              },
+              {
+                "period": "Q4 '20",
+                "value": 70.9054
+              },
+              {
+                "period": "Q1 '21",
+                "value": 67.7989
+              },
+              {
+                "period": "Q2 '21",
+                "value": 67.8945
+              },
+              {
+                "period": "Q3 '21",
+                "value": 70.6888
+              },
+              {
+                "period": "Q4 '21",
+                "value": 72.357
+              },
+              {
+                "period": "Q1 '22",
+                "value": 67.8077
+              },
+              {
+                "period": "Q2 '22",
+                "value": 65.372
+              },
+              {
+                "period": "Q3 '22",
+                "value": 64.9004
+              },
+              {
+                "period": "Q4 '22",
+                "value": 59.6399
+              },
+              {
+                "period": "Q1 '23",
+                "value": 58.7122
+              },
+              {
+                "period": "Q2 '23",
+                "value": 59.0321
+              },
+              {
+                "period": "Q3 '23",
+                "value": 63.3336
+              },
+              {
+                "period": "Q4 '23",
+                "value": 67.5791
+              },
+              {
+                "period": "Q1 '24",
+                "value": 66.0313
+              },
+              {
+                "period": "Q2 '24",
+                "value": 66.8341
+              },
+              {
+                "period": "Q3 '24",
+                "value": 69.1339
+              },
+              {
+                "period": "Q4 '24",
+                "value": 68.8296
+              },
+              {
+                "period": "Q1 '25",
+                "value": 67.0556
+              },
+              {
+                "period": "Q2 '25",
+                "value": 65.7669
+              },
+              {
+                "period": "Q3 '25",
+                "value": 68.5627
+              },
+              {
+                "period": "Q4 '25",
+                "value": 69.0626
+              },
+              {
+                "period": "Q1 '26",
+                "value": 69.2946
+              },
+              {
+                "period": "Q2 '26",
+                "value": 68.3169
+              }
+            ]
+          },
+          {
+            "name": "Other industrial",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": "Q1 '10",
+                "value": 23.389
+              },
+              {
+                "period": "Q2 '10",
+                "value": 23.8302
+              },
+              {
+                "period": "Q3 '10",
+                "value": 22.509
+              },
+              {
+                "period": "Q4 '10",
+                "value": 23.0678
+              },
+              {
+                "period": "Q1 '11",
+                "value": 22.8476
+              },
+              {
+                "period": "Q2 '11",
+                "value": 22.1897
+              },
+              {
+                "period": "Q3 '11",
+                "value": 21.4165
+              },
+              {
+                "period": "Q4 '11",
+                "value": 18.8539
+              },
+              {
+                "period": "Q1 '12",
+                "value": 20.3145
+              },
+              {
+                "period": "Q2 '12",
+                "value": 19.2879
+              },
+              {
+                "period": "Q3 '12",
+                "value": 17.7855
+              },
+              {
+                "period": "Q4 '12",
+                "value": 16.1032
+              },
+              {
+                "period": "Q1 '13",
+                "value": 14.9307
+              },
+              {
+                "period": "Q2 '13",
+                "value": 15.3995
+              },
+              {
+                "period": "Q3 '13",
+                "value": 12.4243
+              },
+              {
+                "period": "Q4 '13",
+                "value": 11.6864
+              },
+              {
+                "period": "Q1 '14",
+                "value": 12.3642
+              },
+              {
+                "period": "Q2 '14",
+                "value": 13.0348
+              },
+              {
+                "period": "Q3 '14",
+                "value": 13.1708
+              },
+              {
+                "period": "Q4 '14",
+                "value": 13.0554
+              },
+              {
+                "period": "Q1 '15",
+                "value": 12.7787
+              },
+              {
+                "period": "Q2 '15",
+                "value": 13.2878
+              },
+              {
+                "period": "Q3 '15",
+                "value": 12.8506
+              },
+              {
+                "period": "Q4 '15",
+                "value": 12.4302
+              },
+              {
+                "period": "Q1 '16",
+                "value": 12.0321
+              },
+              {
+                "period": "Q2 '16",
+                "value": 12.6147
+              },
+              {
+                "period": "Q3 '16",
+                "value": 12.8007
+              },
+              {
+                "period": "Q4 '16",
+                "value": 12.5353
+              },
+              {
+                "period": "Q1 '17",
+                "value": 12.2578
+              },
+              {
+                "period": "Q2 '17",
+                "value": 12.8445
+              },
+              {
+                "period": "Q3 '17",
+                "value": 12.8566
+              },
+              {
+                "period": "Q4 '17",
+                "value": 13.0231
+              },
+              {
+                "period": "Q1 '18",
+                "value": 12.5571
+              },
+              {
+                "period": "Q2 '18",
+                "value": 12.9106
+              },
+              {
+                "period": "Q3 '18",
+                "value": 12.9636
+              },
+              {
+                "period": "Q4 '18",
+                "value": 13.0391
+              },
+              {
+                "period": "Q1 '19",
+                "value": 12.9049
+              },
+              {
+                "period": "Q2 '19",
+                "value": 12.6002
+              },
+              {
+                "period": "Q3 '19",
+                "value": 12.1578
+              },
+              {
+                "period": "Q4 '19",
+                "value": 12.4095
+              },
+              {
+                "period": "Q1 '20",
+                "value": 10.9167
+              },
+              {
+                "period": "Q2 '20",
+                "value": 8.1826
+              },
+              {
+                "period": "Q3 '20",
+                "value": 10.833
+              },
+              {
+                "period": "Q4 '20",
+                "value": 11.9012
+              },
+              {
+                "period": "Q1 '21",
+                "value": 11.9888
+              },
+              {
+                "period": "Q2 '21",
+                "value": 10.788
+              },
+              {
+                "period": "Q3 '21",
+                "value": 11.6465
+              },
+              {
+                "period": "Q4 '21",
+                "value": 12.6041
+              },
+              {
+                "period": "Q1 '22",
+                "value": 12.068
+              },
+              {
+                "period": "Q2 '22",
+                "value": 11.4893
+              },
+              {
+                "period": "Q3 '22",
+                "value": 11.4013
+              },
+              {
+                "period": "Q4 '22",
+                "value": 11.7835
+              },
+              {
+                "period": "Q1 '23",
+                "value": 11.7241
+              },
+              {
+                "period": "Q2 '23",
+                "value": 11.3668
+              },
+              {
+                "period": "Q3 '23",
+                "value": 11.6712
+              },
+              {
+                "period": "Q4 '23",
+                "value": 12.2889
+              },
+              {
+                "period": "Q1 '24",
+                "value": 11.8995
+              },
+              {
+                "period": "Q2 '24",
+                "value": 11.1267
+              },
+              {
+                "period": "Q3 '24",
+                "value": 11.592
+              },
+              {
+                "period": "Q4 '24",
+                "value": 11.859
+              },
+              {
+                "period": "Q1 '25",
+                "value": 11.2843
+              },
+              {
+                "period": "Q2 '25",
+                "value": 10.8031
+              },
+              {
+                "period": "Q3 '25",
+                "value": 11.0838
+              },
+              {
+                "period": "Q4 '25",
+                "value": 11.0374
+              },
+              {
+                "period": "Q1 '26",
+                "value": 10.362
+              },
+              {
+                "period": "Q2 '26",
+                "value": 10.0924
+              }
+            ]
+          },
+          {
+            "name": "Dentistry",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": "Q1 '10",
+                "value": 12.4627
+              },
+              {
+                "period": "Q2 '10",
+                "value": 11.7935
+              },
+              {
+                "period": "Q3 '10",
+                "value": 10.9624
+              },
+              {
+                "period": "Q4 '10",
+                "value": 10.3931
+              },
+              {
+                "period": "Q1 '11",
+                "value": 9.81309
+              },
+              {
+                "period": "Q2 '11",
+                "value": 9.30466
+              },
+              {
+                "period": "Q3 '11",
+                "value": 8.75516
+              },
+              {
+                "period": "Q4 '11",
+                "value": 8.30002
+              },
+              {
+                "period": "Q1 '12",
+                "value": 7.78846
+              },
+              {
+                "period": "Q2 '12",
+                "value": 7.46072
+              },
+              {
+                "period": "Q3 '12",
+                "value": 6.73379
+              },
+              {
+                "period": "Q4 '12",
+                "value": 6.43862
+              },
+              {
+                "period": "Q1 '13",
+                "value": 6.13059
+              },
+              {
+                "period": "Q2 '13",
+                "value": 6.02686
+              },
+              {
+                "period": "Q3 '13",
+                "value": 5.53333
+              },
+              {
+                "period": "Q4 '13",
+                "value": 5.15584
+              },
+              {
+                "period": "Q1 '14",
+                "value": 5.24331
+              },
+              {
+                "period": "Q2 '14",
+                "value": 4.84688
+              },
+              {
+                "period": "Q3 '14",
+                "value": 4.80995
+              },
+              {
+                "period": "Q4 '14",
+                "value": 4.73352
+              },
+              {
+                "period": "Q1 '15",
+                "value": 4.67354
+              },
+              {
+                "period": "Q2 '15",
+                "value": 4.688
+              },
+              {
+                "period": "Q3 '15",
+                "value": 4.64683
+              },
+              {
+                "period": "Q4 '15",
+                "value": 4.54983
+              },
+              {
+                "period": "Q1 '16",
+                "value": 4.46734
+              },
+              {
+                "period": "Q2 '16",
+                "value": 4.48731
+              },
+              {
+                "period": "Q3 '16",
+                "value": 4.37208
+              },
+              {
+                "period": "Q4 '16",
+                "value": 4.29851
+              },
+              {
+                "period": "Q1 '17",
+                "value": 4.22276
+              },
+              {
+                "period": "Q2 '17",
+                "value": 4.23502
+              },
+              {
+                "period": "Q3 '17",
+                "value": 4.03086
+              },
+              {
+                "period": "Q4 '17",
+                "value": 3.85308
+              },
+              {
+                "period": "Q1 '18",
+                "value": 3.98171
+              },
+              {
+                "period": "Q2 '18",
+                "value": 3.98524
+              },
+              {
+                "period": "Q3 '18",
+                "value": 3.73433
+              },
+              {
+                "period": "Q4 '18",
+                "value": 3.57043
+              },
+              {
+                "period": "Q1 '19",
+                "value": 3.52913
+              },
+              {
+                "period": "Q2 '19",
+                "value": 3.70559
+              },
+              {
+                "period": "Q3 '19",
+                "value": 3.48721
+              },
+              {
+                "period": "Q4 '19",
+                "value": 3.20791
+              },
+              {
+                "period": "Q1 '20",
+                "value": 3.20075
+              },
+              {
+                "period": "Q2 '20",
+                "value": 2.57351
+              },
+              {
+                "period": "Q3 '20",
+                "value": 3.13685
+              },
+              {
+                "period": "Q4 '20",
+                "value": 2.94496
+              },
+              {
+                "period": "Q1 '21",
+                "value": 2.89822
+              },
+              {
+                "period": "Q2 '21",
+                "value": 2.88484
+              },
+              {
+                "period": "Q3 '21",
+                "value": 2.84343
+              },
+              {
+                "period": "Q4 '21",
+                "value": 2.72657
+              },
+              {
+                "period": "Q1 '22",
+                "value": 2.72406
+              },
+              {
+                "period": "Q2 '22",
+                "value": 2.64435
+              },
+              {
+                "period": "Q3 '22",
+                "value": 2.47116
+              },
+              {
+                "period": "Q4 '22",
+                "value": 2.43689
+              },
+              {
+                "period": "Q1 '23",
+                "value": 2.39426
+              },
+              {
+                "period": "Q2 '23",
+                "value": 2.38334
+              },
+              {
+                "period": "Q3 '23",
+                "value": 2.30067
+              },
+              {
+                "period": "Q4 '23",
+                "value": 2.32395
+              },
+              {
+                "period": "Q1 '24",
+                "value": 2.27817
+              },
+              {
+                "period": "Q2 '24",
+                "value": 2.26911
+              },
+              {
+                "period": "Q3 '24",
+                "value": 2.18608
+              },
+              {
+                "period": "Q4 '24",
+                "value": 2.14545
+              },
+              {
+                "period": "Q1 '25",
+                "value": 2.0991
+              },
+              {
+                "period": "Q2 '25",
+                "value": 2.06729
+              },
+              {
+                "period": "Q3 '25",
+                "value": 2.04395
+              },
+              {
+                "period": "Q4 '25",
+                "value": 2.00613
+              },
+              {
+                "period": "Q1 '26",
+                "value": 1.94263
+              },
+              {
+                "period": "Q2 '26",
+                "value": 1.94525
+              }
+            ]
+          },
+          {
+            "name": "Investment",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": "Q1 '10",
+                "value": 283.333
+              },
+              {
+                "period": "Q2 '10",
+                "value": 619.536
+              },
+              {
+                "period": "Q3 '10",
+                "value": 382.036
+              },
+              {
+                "period": "Q4 '10",
+                "value": 368.046
+              },
+              {
+                "period": "Q1 '11",
+                "value": 353.436
+              },
+              {
+                "period": "Q2 '11",
+                "value": 398.658
+              },
+              {
+                "period": "Q3 '11",
+                "value": 541.033
+              },
+              {
+                "period": "Q4 '11",
+                "value": 486.547
+              },
+              {
+                "period": "Q1 '12",
+                "value": 416.367
+              },
+              {
+                "period": "Q2 '12",
+                "value": 300.399
+              },
+              {
+                "period": "Q3 '12",
+                "value": 451.269
+              },
+              {
+                "period": "Q4 '12",
+                "value": 467.818
+              },
+              {
+                "period": "Q1 '13",
+                "value": 255.756
+              },
+              {
+                "period": "Q2 '13",
+                "value": 180.16
+              },
+              {
+                "period": "Q3 '13",
+                "value": 203.117
+              },
+              {
+                "period": "Q4 '13",
+                "value": 164.782
+              },
+              {
+                "period": "Q1 '14",
+                "value": 283.246
+              },
+              {
+                "period": "Q2 '14",
+                "value": 224.563
+              },
+              {
+                "period": "Q3 '14",
+                "value": 192.098
+              },
+              {
+                "period": "Q4 '14",
+                "value": 198.944
+              },
+              {
+                "period": "Q1 '15",
+                "value": 293.541
+              },
+              {
+                "period": "Q2 '15",
+                "value": 197.44
+              },
+              {
+                "period": "Q3 '15",
+                "value": 239.288
+              },
+              {
+                "period": "Q4 '15",
+                "value": 233.232
+              },
+              {
+                "period": "Q1 '16",
+                "value": 617.324
+              },
+              {
+                "period": "Q2 '16",
+                "value": 460.384
+              },
+              {
+                "period": "Q3 '16",
+                "value": 348.677
+              },
+              {
+                "period": "Q4 '16",
+                "value": 195.701
+              },
+              {
+                "period": "Q1 '17",
+                "value": 415.117
+              },
+              {
+                "period": "Q2 '17",
+                "value": 313.622
+              },
+              {
+                "period": "Q3 '17",
+                "value": 266.572
+              },
+              {
+                "period": "Q4 '17",
+                "value": 326.632
+              },
+              {
+                "period": "Q1 '18",
+                "value": 291.49
+              },
+              {
+                "period": "Q2 '18",
+                "value": 280.37
+              },
+              {
+                "period": "Q3 '18",
+                "value": 194.412
+              },
+              {
+                "period": "Q4 '18",
+                "value": 400.86
+              },
+              {
+                "period": "Q1 '19",
+                "value": 302.956
+              },
+              {
+                "period": "Q2 '19",
+                "value": 296.833
+              },
+              {
+                "period": "Q3 '19",
+                "value": 413.621
+              },
+              {
+                "period": "Q4 '19",
+                "value": 268.39
+              },
+              {
+                "period": "Q1 '20",
+                "value": 555.931
+              },
+              {
+                "period": "Q2 '20",
+                "value": 597.128
+              },
+              {
+                "period": "Q3 '20",
+                "value": 508.539
+              },
+              {
+                "period": "Q4 '20",
+                "value": 146.074
+              },
+              {
+                "period": "Q1 '21",
+                "value": 181.45
+              },
+              {
+                "period": "Q2 '21",
+                "value": 292.325
+              },
+              {
+                "period": "Q3 '21",
+                "value": 233.91
+              },
+              {
+                "period": "Q4 '21",
+                "value": 304.135
+              },
+              {
+                "period": "Q1 '22",
+                "value": 561.957
+              },
+              {
+                "period": "Q2 '22",
+                "value": 215.621
+              },
+              {
+                "period": "Q3 '22",
+                "value": 106.814
+              },
+              {
+                "period": "Q4 '22",
+                "value": 251.109
+              },
+              {
+                "period": "Q1 '23",
+                "value": 279.945
+              },
+              {
+                "period": "Q2 '23",
+                "value": 256.975
+              },
+              {
+                "period": "Q3 '23",
+                "value": 161.573
+              },
+              {
+                "period": "Q4 '23",
+                "value": 263.164
+              },
+              {
+                "period": "Q1 '24",
+                "value": 211.157
+              },
+              {
+                "period": "Q2 '24",
+                "value": 272.136
+              },
+              {
+                "period": "Q3 '24",
+                "value": 372.421
+              },
+              {
+                "period": "Q4 '24",
+                "value": 349.707
+              },
+              {
+                "period": "Q1 '25",
+                "value": 564.501
+              },
+              {
+                "period": "Q2 '25",
+                "value": 486.757
+              },
+              {
+                "period": "Q3 '25",
+                "value": 554.129
+              },
+              {
+                "period": "Q4 '25",
+                "value": 603.868
+              },
+              {
+                "period": "Q1 '26",
+                "value": 539.209
+              },
+              {
+                "period": "Q2 '26",
+                "value": 262.245
+              }
+            ]
+          },
+          {
+            "name": "Total bc",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": "Q1 '10",
+                "value": 261.366
+              },
+              {
+                "period": "Q2 '10",
+                "value": 319.151
+              },
+              {
+                "period": "Q3 '10",
+                "value": 328.453
+              },
+              {
+                "period": "Q4 '10",
+                "value": 337.145
+              },
+              {
+                "period": "Q1 '11",
+                "value": 406.643
+              },
+              {
+                "period": "Q2 '11",
+                "value": 341.529
+              },
+              {
+                "period": "Q3 '11",
+                "value": 428.839
+              },
+              {
+                "period": "Q4 '11",
+                "value": 360.782
+              },
+              {
+                "period": "Q1 '12",
+                "value": 353.767
+              },
+              {
+                "period": "Q2 '12",
+                "value": 301.852
+              },
+              {
+                "period": "Q3 '12",
+                "value": 307.922
+              },
+              {
+                "period": "Q4 '12",
+                "value": 379.777
+              },
+              {
+                "period": "Q1 '13",
+                "value": 446.601
+              },
+              {
+                "period": "Q2 '13",
+                "value": 601.756
+              },
+              {
+                "period": "Q3 '13",
+                "value": 326.348
+              },
+              {
+                "period": "Q4 '13",
+                "value": 358.33
+              },
+              {
+                "period": "Q1 '14",
+                "value": 291.423
+              },
+              {
+                "period": "Q2 '14",
+                "value": 247.369
+              },
+              {
+                "period": "Q3 '14",
+                "value": 239.585
+              },
+              {
+                "period": "Q4 '14",
+                "value": 282.736
+              },
+              {
+                "period": "Q1 '15",
+                "value": 265.724
+              },
+              {
+                "period": "Q2 '15",
+                "value": 217.523
+              },
+              {
+                "period": "Q3 '15",
+                "value": 304.484
+              },
+              {
+                "period": "Q4 '15",
+                "value": 299.378
+              },
+              {
+                "period": "Q1 '16",
+                "value": 273.26
+              },
+              {
+                "period": "Q2 '16",
+                "value": 223.284
+              },
+              {
+                "period": "Q3 '16",
+                "value": 201.416
+              },
+              {
+                "period": "Q4 '16",
+                "value": 381.044
+              },
+              {
+                "period": "Q1 '17",
+                "value": 305.46
+              },
+              {
+                "period": "Q2 '17",
+                "value": 251.101
+              },
+              {
+                "period": "Q3 '17",
+                "value": 234.308
+              },
+              {
+                "period": "Q4 '17",
+                "value": 260.359
+              },
+              {
+                "period": "Q1 '18",
+                "value": 262.279
+              },
+              {
+                "period": "Q2 '18",
+                "value": 250.421
+              },
+              {
+                "period": "Q3 '18",
+                "value": 298.726
+              },
+              {
+                "period": "Q4 '18",
+                "value": 285.461
+              },
+              {
+                "period": "Q1 '19",
+                "value": 260.019
+              },
+              {
+                "period": "Q2 '19",
+                "value": 223.176
+              },
+              {
+                "period": "Q3 '19",
+                "value": 151.247
+              },
+              {
+                "period": "Q4 '19",
+                "value": 243.754
+              },
+              {
+                "period": "Q1 '20",
+                "value": 255.025
+              },
+              {
+                "period": "Q2 '20",
+                "value": 164.019
+              },
+              {
+                "period": "Q3 '20",
+                "value": 224.647
+              },
+              {
+                "period": "Q4 '20",
+                "value": 271.433
+              },
+              {
+                "period": "Q1 '21",
+                "value": 357.585
+              },
+              {
+                "period": "Q2 '21",
+                "value": 251.588
+              },
+              {
+                "period": "Q3 '21",
+                "value": 263.719
+              },
+              {
+                "period": "Q4 '21",
+                "value": 327.546
+              },
+              {
+                "period": "Q1 '22",
+                "value": 289.382
+              },
+              {
+                "period": "Q2 '22",
+                "value": 263.632
+              },
+              {
+                "period": "Q3 '22",
+                "value": 350.536
+              },
+              {
+                "period": "Q4 '22",
+                "value": 340.206
+              },
+              {
+                "period": "Q1 '23",
+                "value": 308.402
+              },
+              {
+                "period": "Q2 '23",
+                "value": 277.789
+              },
+              {
+                "period": "Q3 '23",
+                "value": 299.317
+              },
+              {
+                "period": "Q4 '23",
+                "value": 318.182
+              },
+              {
+                "period": "Q1 '24",
+                "value": 323.748
+              },
+              {
+                "period": "Q2 '24",
+                "value": 278.774
+              },
+              {
+                "period": "Q3 '24",
+                "value": 276.609
+              },
+              {
+                "period": "Q4 '24",
+                "value": 329.409
+              },
+              {
+                "period": "Q1 '25",
+                "value": 333.737
+              },
+              {
+                "period": "Q2 '25",
+                "value": 315.62
+              },
+              {
+                "period": "Q3 '25",
+                "value": 328.445
+              },
+              {
+                "period": "Q4 '25",
+                "value": 428.136
+              },
+              {
+                "period": "Q1 '26",
+                "value": 476.779
+              },
+              {
+                "period": "Q2 '26",
+                "value": 307.083
+              }
+            ]
+          },
+          {
+            "name": "Physical bar",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": "Q1 '10",
+                "value": 191.831
+              },
+              {
+                "period": "Q2 '10",
+                "value": 228.617
+              },
+              {
+                "period": "Q3 '10",
+                "value": 238.571
+              },
+              {
+                "period": "Q4 '10",
+                "value": 259.48
+              },
+              {
+                "period": "Q1 '11",
+                "value": 306.997
+              },
+              {
+                "period": "Q2 '11",
+                "value": 253.51
+              },
+              {
+                "period": "Q3 '11",
+                "value": 316.007
+              },
+              {
+                "period": "Q4 '11",
+                "value": 265.154
+              },
+              {
+                "period": "Q1 '12",
+                "value": 262.575
+              },
+              {
+                "period": "Q2 '12",
+                "value": 219.722
+              },
+              {
+                "period": "Q3 '12",
+                "value": 224.407
+              },
+              {
+                "period": "Q4 '12",
+                "value": 278.311
+              },
+              {
+                "period": "Q1 '13",
+                "value": 329.27
+              },
+              {
+                "period": "Q2 '13",
+                "value": 446.294
+              },
+              {
+                "period": "Q3 '13",
+                "value": 254.524
+              },
+              {
+                "period": "Q4 '13",
+                "value": 242.437
+              },
+              {
+                "period": "Q1 '14",
+                "value": 208.812
+              },
+              {
+                "period": "Q2 '14",
+                "value": 178.267
+              },
+              {
+                "period": "Q3 '14",
+                "value": 181.74
+              },
+              {
+                "period": "Q4 '14",
+                "value": 206.189
+              },
+              {
+                "period": "Q1 '15",
+                "value": 198.518
+              },
+              {
+                "period": "Q2 '15",
+                "value": 156.53
+              },
+              {
+                "period": "Q3 '15",
+                "value": 207.097
+              },
+              {
+                "period": "Q4 '15",
+                "value": 224.638
+              },
+              {
+                "period": "Q1 '16",
+                "value": 211.209
+              },
+              {
+                "period": "Q2 '16",
+                "value": 163.325
+              },
+              {
+                "period": "Q3 '16",
+                "value": 148.647
+              },
+              {
+                "period": "Q4 '16",
+                "value": 279.991
+              },
+              {
+                "period": "Q1 '17",
+                "value": 246.907
+              },
+              {
+                "period": "Q2 '17",
+                "value": 183.836
+              },
+              {
+                "period": "Q3 '17",
+                "value": 166.358
+              },
+              {
+                "period": "Q4 '17",
+                "value": 189.556
+              },
+              {
+                "period": "Q1 '18",
+                "value": 196.273
+              },
+              {
+                "period": "Q2 '18",
+                "value": 181.476
+              },
+              {
+                "period": "Q3 '18",
+                "value": 208.844
+              },
+              {
+                "period": "Q4 '18",
+                "value": 195.111
+              },
+              {
+                "period": "Q1 '19",
+                "value": 187.78
+              },
+              {
+                "period": "Q2 '19",
+                "value": 154.291
+              },
+              {
+                "period": "Q3 '19",
+                "value": 93.5202
+              },
+              {
+                "period": "Q4 '19",
+                "value": 154.819
+              },
+              {
+                "period": "Q1 '20",
+                "value": 161.675
+              },
+              {
+                "period": "Q2 '20",
+                "value": 100.733
+              },
+              {
+                "period": "Q3 '20",
+                "value": 117.771
+              },
+              {
+                "period": "Q4 '20",
+                "value": 174.587
+              },
+              {
+                "period": "Q1 '21",
+                "value": 239.375
+              },
+              {
+                "period": "Q2 '21",
+                "value": 178.566
+              },
+              {
+                "period": "Q3 '21",
+                "value": 184.506
+              },
+              {
+                "period": "Q4 '21",
+                "value": 227.612
+              },
+              {
+                "period": "Q1 '22",
+                "value": 188.07
+              },
+              {
+                "period": "Q2 '22",
+                "value": 177.982
+              },
+              {
+                "period": "Q3 '22",
+                "value": 231.025
+              },
+              {
+                "period": "Q4 '22",
+                "value": 225.343
+              },
+              {
+                "period": "Q1 '23",
+                "value": 190.162
+              },
+              {
+                "period": "Q2 '23",
+                "value": 167.839
+              },
+              {
+                "period": "Q3 '23",
+                "value": 210.879
+              },
+              {
+                "period": "Q4 '23",
+                "value": 225.653
+              },
+              {
+                "period": "Q1 '24",
+                "value": 232.726
+              },
+              {
+                "period": "Q2 '24",
+                "value": 203.476
+              },
+              {
+                "period": "Q3 '24",
+                "value": 204.396
+              },
+              {
+                "period": "Q4 '24",
+                "value": 240.629
+              },
+              {
+                "period": "Q1 '25",
+                "value": 265.113
+              },
+              {
+                "period": "Q2 '25",
+                "value": 250.727
+              },
+              {
+                "period": "Q3 '25",
+                "value": 251.038
+              },
+              {
+                "period": "Q4 '25",
+                "value": 331.405
+              },
+              {
+                "period": "Q1 '26",
+                "value": 397.133
+              },
+              {
+                "period": "Q2 '26",
+                "value": 247.772
+              }
+            ]
+          },
+          {
+            "name": "Official coin",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": "Q1 '10",
+                "value": 46.7008
+              },
+              {
+                "period": "Q2 '10",
+                "value": 73.4513
+              },
+              {
+                "period": "Q3 '10",
+                "value": 64.2219
+              },
+              {
+                "period": "Q4 '10",
+                "value": 51.6539
+              },
+              {
+                "period": "Q1 '11",
+                "value": 72.4921
+              },
+              {
+                "period": "Q2 '11",
+                "value": 62.0304
+              },
+              {
+                "period": "Q3 '11",
+                "value": 86.6852
+              },
+              {
+                "period": "Q4 '11",
+                "value": 72.0046
+              },
+              {
+                "period": "Q1 '12",
+                "value": 63.6457
+              },
+              {
+                "period": "Q2 '12",
+                "value": 58.3919
+              },
+              {
+                "period": "Q3 '12",
+                "value": 57.0508
+              },
+              {
+                "period": "Q4 '12",
+                "value": 69.6388
+              },
+              {
+                "period": "Q1 '13",
+                "value": 86.0654
+              },
+              {
+                "period": "Q2 '13",
+                "value": 112.622
+              },
+              {
+                "period": "Q3 '13",
+                "value": 51.5604
+              },
+              {
+                "period": "Q4 '13",
+                "value": 91.7507
+              },
+              {
+                "period": "Q1 '14",
+                "value": 64.8359
+              },
+              {
+                "period": "Q2 '14",
+                "value": 49.3024
+              },
+              {
+                "period": "Q3 '14",
+                "value": 36.0062
+              },
+              {
+                "period": "Q4 '14",
+                "value": 55.3177
+              },
+              {
+                "period": "Q1 '15",
+                "value": 51.0599
+              },
+              {
+                "period": "Q2 '15",
+                "value": 45.9781
+              },
+              {
+                "period": "Q3 '15",
+                "value": 74.6899
+              },
+              {
+                "period": "Q4 '15",
+                "value": 52.6147
+              },
+              {
+                "period": "Q1 '16",
+                "value": 49.2556
+              },
+              {
+                "period": "Q2 '16",
+                "value": 46.128
+              },
+              {
+                "period": "Q3 '16",
+                "value": 34.5716
+              },
+              {
+                "period": "Q4 '16",
+                "value": 77.9161
+              },
+              {
+                "period": "Q1 '17",
+                "value": 41.7062
+              },
+              {
+                "period": "Q2 '17",
+                "value": 47.9671
+              },
+              {
+                "period": "Q3 '17",
+                "value": 50.2119
+              },
+              {
+                "period": "Q4 '17",
+                "value": 48.2335
+              },
+              {
+                "period": "Q1 '18",
+                "value": 50.53
+              },
+              {
+                "period": "Q2 '18",
+                "value": 51.554
+              },
+              {
+                "period": "Q3 '18",
+                "value": 71.5269
+              },
+              {
+                "period": "Q4 '18",
+                "value": 68.2729
+              },
+              {
+                "period": "Q1 '19",
+                "value": 55.6045
+              },
+              {
+                "period": "Q2 '19",
+                "value": 50.3026
+              },
+              {
+                "period": "Q3 '19",
+                "value": 44.8697
+              },
+              {
+                "period": "Q4 '19",
+                "value": 69.8756
+              },
+              {
+                "period": "Q1 '20",
+                "value": 78.7847
+              },
+              {
+                "period": "Q2 '20",
+                "value": 51.5584
+              },
+              {
+                "period": "Q3 '20",
+                "value": 84.1725
+              },
+              {
+                "period": "Q4 '20",
+                "value": 76.1212
+              },
+              {
+                "period": "Q1 '21",
+                "value": 99.3607
+              },
+              {
+                "period": "Q2 '21",
+                "value": 59.3871
+              },
+              {
+                "period": "Q3 '21",
+                "value": 55.0963
+              },
+              {
+                "period": "Q4 '21",
+                "value": 70.7736
+              },
+              {
+                "period": "Q1 '22",
+                "value": 81.6709
+              },
+              {
+                "period": "Q2 '22",
+                "value": 67.838
+              },
+              {
+                "period": "Q3 '22",
+                "value": 86.2754
+              },
+              {
+                "period": "Q4 '22",
+                "value": 85.7973
+              },
+              {
+                "period": "Q1 '23",
+                "value": 93.7727
+              },
+              {
+                "period": "Q2 '23",
+                "value": 85.4304
+              },
+              {
+                "period": "Q3 '23",
+                "value": 54.3754
+              },
+              {
+                "period": "Q4 '23",
+                "value": 60.5145
+              },
+              {
+                "period": "Q1 '24",
+                "value": 66.3604
+              },
+              {
+                "period": "Q2 '24",
+                "value": 49.8552
+              },
+              {
+                "period": "Q3 '24",
+                "value": 32.3187
+              },
+              {
+                "period": "Q4 '24",
+                "value": 52.7915
+              },
+              {
+                "period": "Q1 '25",
+                "value": 45.8899
+              },
+              {
+                "period": "Q2 '25",
+                "value": 40.0808
+              },
+              {
+                "period": "Q3 '25",
+                "value": 31.5532
+              },
+              {
+                "period": "Q4 '25",
+                "value": 54.2994
+              },
+              {
+                "period": "Q1 '26",
+                "value": 51.7631
+              },
+              {
+                "period": "Q2 '26",
+                "value": 33.5308
+              }
+            ]
+          },
+          {
+            "name": "Medals coin",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": "Q1 '10",
+                "value": 22.8347
+              },
+              {
+                "period": "Q2 '10",
+                "value": 17.0824
+              },
+              {
+                "period": "Q3 '10",
+                "value": 25.6601
+              },
+              {
+                "period": "Q4 '10",
+                "value": 26.0115
+              },
+              {
+                "period": "Q1 '11",
+                "value": 27.1541
+              },
+              {
+                "period": "Q2 '11",
+                "value": 25.989
+              },
+              {
+                "period": "Q3 '11",
+                "value": 26.1462
+              },
+              {
+                "period": "Q4 '11",
+                "value": 23.624
+              },
+              {
+                "period": "Q1 '12",
+                "value": 27.5464
+              },
+              {
+                "period": "Q2 '12",
+                "value": 23.7387
+              },
+              {
+                "period": "Q3 '12",
+                "value": 26.4639
+              },
+              {
+                "period": "Q4 '12",
+                "value": 31.8271
+              },
+              {
+                "period": "Q1 '13",
+                "value": 31.2657
+              },
+              {
+                "period": "Q2 '13",
+                "value": 42.8394
+              },
+              {
+                "period": "Q3 '13",
+                "value": 20.263
+              },
+              {
+                "period": "Q4 '13",
+                "value": 24.1429
+              },
+              {
+                "period": "Q1 '14",
+                "value": 17.7749
+              },
+              {
+                "period": "Q2 '14",
+                "value": 19.7996
+              },
+              {
+                "period": "Q3 '14",
+                "value": 21.8383
+              },
+              {
+                "period": "Q4 '14",
+                "value": 21.2299
+              },
+              {
+                "period": "Q1 '15",
+                "value": 16.1458
+              },
+              {
+                "period": "Q2 '15",
+                "value": 15.0148
+              },
+              {
+                "period": "Q3 '15",
+                "value": 22.6966
+              },
+              {
+                "period": "Q4 '15",
+                "value": 22.1256
+              },
+              {
+                "period": "Q1 '16",
+                "value": 12.795
+              },
+              {
+                "period": "Q2 '16",
+                "value": 13.831
+              },
+              {
+                "period": "Q3 '16",
+                "value": 18.1977
+              },
+              {
+                "period": "Q4 '16",
+                "value": 23.1372
+              },
+              {
+                "period": "Q1 '17",
+                "value": 16.8468
+              },
+              {
+                "period": "Q2 '17",
+                "value": 19.2973
+              },
+              {
+                "period": "Q3 '17",
+                "value": 17.7381
+              },
+              {
+                "period": "Q4 '17",
+                "value": 22.5699
+              },
+              {
+                "period": "Q1 '18",
+                "value": 15.4762
+              },
+              {
+                "period": "Q2 '18",
+                "value": 17.3909
+              },
+              {
+                "period": "Q3 '18",
+                "value": 18.3547
+              },
+              {
+                "period": "Q4 '18",
+                "value": 22.0776
+              },
+              {
+                "period": "Q1 '19",
+                "value": 16.6345
+              },
+              {
+                "period": "Q2 '19",
+                "value": 18.5822
+              },
+              {
+                "period": "Q3 '19",
+                "value": 12.857
+              },
+              {
+                "period": "Q4 '19",
+                "value": 19.0593
+              },
+              {
+                "period": "Q1 '20",
+                "value": 14.5646
+              },
+              {
+                "period": "Q2 '20",
+                "value": 11.728
+              },
+              {
+                "period": "Q3 '20",
+                "value": 22.7035
+              },
+              {
+                "period": "Q4 '20",
+                "value": 20.7248
+              },
+              {
+                "period": "Q1 '21",
+                "value": 18.8501
+              },
+              {
+                "period": "Q2 '21",
+                "value": 13.6354
+              },
+              {
+                "period": "Q3 '21",
+                "value": 24.1161
+              },
+              {
+                "period": "Q4 '21",
+                "value": 29.1607
+              },
+              {
+                "period": "Q1 '22",
+                "value": 19.6412
+              },
+              {
+                "period": "Q2 '22",
+                "value": 17.8117
+              },
+              {
+                "period": "Q3 '22",
+                "value": 33.2358
+              },
+              {
+                "period": "Q4 '22",
+                "value": 29.0656
+              },
+              {
+                "period": "Q1 '23",
+                "value": 24.4671
+              },
+              {
+                "period": "Q2 '23",
+                "value": 24.5199
+              },
+              {
+                "period": "Q3 '23",
+                "value": 34.0624
+              },
+              {
+                "period": "Q4 '23",
+                "value": 32.0146
+              },
+              {
+                "period": "Q1 '24",
+                "value": 24.6617
+              },
+              {
+                "period": "Q2 '24",
+                "value": 25.4428
+              },
+              {
+                "period": "Q3 '24",
+                "value": 39.8941
+              },
+              {
+                "period": "Q4 '24",
+                "value": 35.9886
+              },
+              {
+                "period": "Q1 '25",
+                "value": 22.7346
+              },
+              {
+                "period": "Q2 '25",
+                "value": 24.8126
+              },
+              {
+                "period": "Q3 '25",
+                "value": 45.8542
+              },
+              {
+                "period": "Q4 '25",
+                "value": 42.4314
+              },
+              {
+                "period": "Q1 '26",
+                "value": 27.8833
+              },
+              {
+                "period": "Q2 '26",
+                "value": 25.7802
+              }
+            ]
+          },
+          {
+            "name": "Etfs",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": "Q1 '10",
+                "value": 21.9665
+              },
+              {
+                "period": "Q2 '10",
+                "value": 300.385
+              },
+              {
+                "period": "Q3 '10",
+                "value": 53.5831
+              },
+              {
+                "period": "Q4 '10",
+                "value": 30.9005
+              },
+              {
+                "period": "Q1 '11",
+                "value": -53.207
+              },
+              {
+                "period": "Q2 '11",
+                "value": 57.1294
+              },
+              {
+                "period": "Q3 '11",
+                "value": 112.195
+              },
+              {
+                "period": "Q4 '11",
+                "value": 125.764
+              },
+              {
+                "period": "Q1 '12",
+                "value": 62.6
+              },
+              {
+                "period": "Q2 '12",
+                "value": -1.45349
+              },
+              {
+                "period": "Q3 '12",
+                "value": 143.348
+              },
+              {
+                "period": "Q4 '12",
+                "value": 88.0411
+              },
+              {
+                "period": "Q1 '13",
+                "value": -190.845
+              },
+              {
+                "period": "Q2 '13",
+                "value": -421.596
+              },
+              {
+                "period": "Q3 '13",
+                "value": -123.231
+              },
+              {
+                "period": "Q4 '13",
+                "value": -193.548
+              },
+              {
+                "period": "Q1 '14",
+                "value": -8.17624
+              },
+              {
+                "period": "Q2 '14",
+                "value": -22.8061
+              },
+              {
+                "period": "Q3 '14",
+                "value": -47.4872
+              },
+              {
+                "period": "Q4 '14",
+                "value": -83.7921
+              },
+              {
+                "period": "Q1 '15",
+                "value": 27.8177
+              },
+              {
+                "period": "Q2 '15",
+                "value": -20.0828
+              },
+              {
+                "period": "Q3 '15",
+                "value": -65.1958
+              },
+              {
+                "period": "Q4 '15",
+                "value": -66.1456
+              },
+              {
+                "period": "Q1 '16",
+                "value": 344.064
+              },
+              {
+                "period": "Q2 '16",
+                "value": 237.1
+              },
+              {
+                "period": "Q3 '16",
+                "value": 147.261
+              },
+              {
+                "period": "Q4 '16",
+                "value": -185.343
+              },
+              {
+                "period": "Q1 '17",
+                "value": 109.657
+              },
+              {
+                "period": "Q2 '17",
+                "value": 62.521
+              },
+              {
+                "period": "Q3 '17",
+                "value": 32.2646
+              },
+              {
+                "period": "Q4 '17",
+                "value": 66.2732
+              },
+              {
+                "period": "Q1 '18",
+                "value": 29.2102
+              },
+              {
+                "period": "Q2 '18",
+                "value": 29.9491
+              },
+              {
+                "period": "Q3 '18",
+                "value": -104.314
+              },
+              {
+                "period": "Q4 '18",
+                "value": 115.399
+              },
+              {
+                "period": "Q1 '19",
+                "value": 42.9366
+              },
+              {
+                "period": "Q2 '19",
+                "value": 73.6568
+              },
+              {
+                "period": "Q3 '19",
+                "value": 262.374
+              },
+              {
+                "period": "Q4 '19",
+                "value": 24.6352
+              },
+              {
+                "period": "Q1 '20",
+                "value": 300.907
+              },
+              {
+                "period": "Q2 '20",
+                "value": 433.109
+              },
+              {
+                "period": "Q3 '20",
+                "value": 283.892
+              },
+              {
+                "period": "Q4 '20",
+                "value": -125.359
+              },
+              {
+                "period": "Q1 '21",
+                "value": -176.135
+              },
+              {
+                "period": "Q2 '21",
+                "value": 40.7368
+              },
+              {
+                "period": "Q3 '21",
+                "value": -29.8083
+              },
+              {
+                "period": "Q4 '21",
+                "value": -23.4118
+              },
+              {
+                "period": "Q1 '22",
+                "value": 272.574
+              },
+              {
+                "period": "Q2 '22",
+                "value": -48.0109
+              },
+              {
+                "period": "Q3 '22",
+                "value": -243.723
+              },
+              {
+                "period": "Q4 '22",
+                "value": -89.0966
+              },
+              {
+                "period": "Q1 '23",
+                "value": -28.4564
+              },
+              {
+                "period": "Q2 '23",
+                "value": -20.814
+              },
+              {
+                "period": "Q3 '23",
+                "value": -137.744
+              },
+              {
+                "period": "Q4 '23",
+                "value": -55.0183
+              },
+              {
+                "period": "Q1 '24",
+                "value": -112.591
+              },
+              {
+                "period": "Q2 '24",
+                "value": -6.63824
+              },
+              {
+                "period": "Q3 '24",
+                "value": 95.8121
+              },
+              {
+                "period": "Q4 '24",
+                "value": 20.298
+              },
+              {
+                "period": "Q1 '25",
+                "value": 230.764
+              },
+              {
+                "period": "Q2 '25",
+                "value": 171.137
+              },
+              {
+                "period": "Q3 '25",
+                "value": 225.684
+              },
+              {
+                "period": "Q4 '25",
+                "value": 175.733
+              },
+              {
+                "period": "Q1 '26",
+                "value": 62.4302
+              },
+              {
+                "period": "Q2 '26",
+                "value": -44.8384
+              }
+            ]
+          },
+          {
+            "name": "Central banks",
+            "unit": "tonnes",
+            "observations": [
+              {
+                "period": "Q1 '10",
+                "value": 59.7102
+              },
+              {
+                "period": "Q2 '10",
+                "value": 14.2143
+              },
+              {
+                "period": "Q3 '10",
+                "value": 24.0359
+              },
+              {
+                "period": "Q4 '10",
+                "value": -18.8099
+              },
+              {
+                "period": "Q1 '11",
+                "value": 142.464
+              },
+              {
+                "period": "Q2 '11",
+                "value": 69.4448
+              },
+              {
+                "period": "Q3 '11",
+                "value": 148.808
+              },
+              {
+                "period": "Q4 '11",
+                "value": 120.07
+              },
+              {
+                "period": "Q1 '12",
+                "value": 122.474
+              },
+              {
+                "period": "Q2 '12",
+                "value": 170.69
+              },
+              {
+                "period": "Q3 '12",
+                "value": 117.756
+              },
+              {
+                "period": "Q4 '12",
+                "value": 158.263
+              },
+              {
+                "period": "Q1 '13",
+                "value": 170.547
+              },
+              {
+                "period": "Q2 '13",
+                "value": 181.435
+              },
+              {
+                "period": "Q3 '13",
+                "value": 126.881
+              },
+              {
+                "period": "Q4 '13",
+                "value": 150.586
+              },
+              {
+                "period": "Q1 '14",
+                "value": 118.798
+              },
+              {
+                "period": "Q2 '14",
+                "value": 169.596
+              },
+              {
+                "period": "Q3 '14",
+                "value": 176.981
+              },
+              {
+                "period": "Q4 '14",
+                "value": 135.757
+              },
+              {
+                "period": "Q1 '15",
+                "value": 103.065
+              },
+              {
+                "period": "Q2 '15",
+                "value": 141.36
+              },
+              {
+                "period": "Q3 '15",
+                "value": 172.405
+              },
+              {
+                "period": "Q4 '15",
+                "value": 162.72
+              },
+              {
+                "period": "Q1 '16",
+                "value": 110.588
+              },
+              {
+                "period": "Q2 '16",
+                "value": 84.9244
+              },
+              {
+                "period": "Q3 '16",
+                "value": 88.9506
+              },
+              {
+                "period": "Q4 '16",
+                "value": 110.397
+              },
+              {
+                "period": "Q1 '17",
+                "value": 92.0429
+              },
+              {
+                "period": "Q2 '17",
+                "value": 96.2613
+              },
+              {
+                "period": "Q3 '17",
+                "value": 96.5934
+              },
+              {
+                "period": "Q4 '17",
+                "value": 93.6585
+              },
+              {
+                "period": "Q1 '18",
+                "value": 84.7974
+              },
+              {
+                "period": "Q2 '18",
+                "value": 152.771
+              },
+              {
+                "period": "Q3 '18",
+                "value": 240.545
+              },
+              {
+                "period": "Q4 '18",
+                "value": 178.116
+              },
+              {
+                "period": "Q1 '19",
+                "value": 146.231
+              },
+              {
+                "period": "Q2 '19",
+                "value": 227.81
+              },
+              {
+                "period": "Q3 '19",
+                "value": 113.458
+              },
+              {
+                "period": "Q4 '19",
+                "value": 117.914
+              },
+              {
+                "period": "Q1 '20",
+                "value": 140.767
+              },
+              {
+                "period": "Q2 '20",
+                "value": 63.7369
+              },
+              {
+                "period": "Q3 '20",
+                "value": -10.5978
+              },
+              {
+                "period": "Q4 '20",
+                "value": 61.0384
+              },
+              {
+                "period": "Q1 '21",
+                "value": 115.606
+              },
+              {
+                "period": "Q2 '21",
+                "value": 209.644
+              },
+              {
+                "period": "Q3 '21",
+                "value": 90.5647
+              },
+              {
+                "period": "Q4 '21",
+                "value": 34.2982
+              },
+              {
+                "period": "Q1 '22",
+                "value": 82.4364
+              },
+              {
+                "period": "Q2 '22",
+                "value": 158.567
+              },
+              {
+                "period": "Q3 '22",
+                "value": 456.908
+              },
+              {
+                "period": "Q4 '22",
+                "value": 382.097
+              },
+              {
+                "period": "Q1 '23",
+                "value": 290.419
+              },
+              {
+                "period": "Q2 '23",
+                "value": 176.341
+              },
+              {
+                "period": "Q3 '23",
+                "value": 367.265
+              },
+              {
+                "period": "Q4 '23",
+                "value": 216.79
+              },
+              {
+                "period": "Q1 '24",
+                "value": 313.297
+              },
+              {
+                "period": "Q2 '24",
+                "value": 211.52
+              },
+              {
+                "period": "Q3 '24",
+                "value": 196.39
+              },
+              {
+                "period": "Q4 '24",
+                "value": 365.086
+              },
+              {
+                "period": "Q1 '25",
+                "value": 235.874
+              },
+              {
+                "period": "Q2 '25",
+                "value": 177.855
+              },
+              {
+                "period": "Q3 '25",
+                "value": 226.252
+              },
+              {
+                "period": "Q4 '25",
+                "value": 208.188
+              },
+              {
+                "period": "Q1 '26",
+                "value": 56.5173
+              },
+              {
+                "period": "Q2 '26",
+                "value": 288.862
+              }
+            ]
+          },
+          {
+            "name": "LBMA",
+            "unit": "USD per troy ounce",
+            "observations": [
+              {
+                "period": "Q1 '10",
+                "value": 1109.1
+              },
+              {
+                "period": "Q2 '10",
+                "value": 1196.7
+              },
+              {
+                "period": "Q3 '10",
+                "value": 1226.8
+              },
+              {
+                "period": "Q4 '10",
+                "value": 1366.8
+              },
+              {
+                "period": "Q1 '11",
+                "value": 1386.3
+              },
+              {
+                "period": "Q2 '11",
+                "value": 1506.1
+              },
+              {
+                "period": "Q3 '11",
+                "value": 1702.1
+              },
+              {
+                "period": "Q4 '11",
+                "value": 1688.0
+              },
+              {
+                "period": "Q1 '12",
+                "value": 1690.6
+              },
+              {
+                "period": "Q2 '12",
+                "value": 1609.5
+              },
+              {
+                "period": "Q3 '12",
+                "value": 1652.0
+              },
+              {
+                "period": "Q4 '12",
+                "value": 1721.8
+              },
+              {
+                "period": "Q1 '13",
+                "value": 1631.8
+              },
+              {
+                "period": "Q2 '13",
+                "value": 1414.8
+              },
+              {
+                "period": "Q3 '13",
+                "value": 1326.3
+              },
+              {
+                "period": "Q4 '13",
+                "value": 1276.2
+              },
+              {
+                "period": "Q1 '14",
+                "value": 1293.1
+              },
+              {
+                "period": "Q2 '14",
+                "value": 1288.4
+              },
+              {
+                "period": "Q3 '14",
+                "value": 1281.9
+              },
+              {
+                "period": "Q4 '14",
+                "value": 1201.4
+              },
+              {
+                "period": "Q1 '15",
+                "value": 1218.5
+              },
+              {
+                "period": "Q2 '15",
+                "value": 1192.3
+              },
+              {
+                "period": "Q3 '15",
+                "value": 1124.3
+              },
+              {
+                "period": "Q4 '15",
+                "value": 1106.5
+              },
+              {
+                "period": "Q1 '16",
+                "value": 1182.6
+              },
+              {
+                "period": "Q2 '16",
+                "value": 1259.6
+              },
+              {
+                "period": "Q3 '16",
+                "value": 1334.8
+              },
+              {
+                "period": "Q4 '16",
+                "value": 1221.6
+              },
+              {
+                "period": "Q1 '17",
+                "value": 1219.5
+              },
+              {
+                "period": "Q2 '17",
+                "value": 1256.6
+              },
+              {
+                "period": "Q3 '17",
+                "value": 1277.9
+              },
+              {
+                "period": "Q4 '17",
+                "value": 1275.4
+              },
+              {
+                "period": "Q1 '18",
+                "value": 1329.3
+              },
+              {
+                "period": "Q2 '18",
+                "value": 1306.0
+              },
+              {
+                "period": "Q3 '18",
+                "value": 1213.2
+              },
+              {
+                "period": "Q4 '18",
+                "value": 1226.3
+              },
+              {
+                "period": "Q1 '19",
+                "value": 1303.8
+              },
+              {
+                "period": "Q2 '19",
+                "value": 1309.4
+              },
+              {
+                "period": "Q3 '19",
+                "value": 1472.5
+              },
+              {
+                "period": "Q4 '19",
+                "value": 1481.0
+              },
+              {
+                "period": "Q1 '20",
+                "value": 1582.8
+              },
+              {
+                "period": "Q2 '20",
+                "value": 1711.1
+              },
+              {
+                "period": "Q3 '20",
+                "value": 1908.6
+              },
+              {
+                "period": "Q4 '20",
+                "value": 1874.2
+              },
+              {
+                "period": "Q1 '21",
+                "value": 1794.0
+              },
+              {
+                "period": "Q2 '21",
+                "value": 1816.5
+              },
+              {
+                "period": "Q3 '21",
+                "value": 1789.5
+              },
+              {
+                "period": "Q4 '21",
+                "value": 1795.3
+              },
+              {
+                "period": "Q1 '22",
+                "value": 1877.2
+              },
+              {
+                "period": "Q2 '22",
+                "value": 1870.6
+              },
+              {
+                "period": "Q3 '22",
+                "value": 1728.9
+              },
+              {
+                "period": "Q4 '22",
+                "value": 1725.8
+              },
+              {
+                "period": "Q1 '23",
+                "value": 1889.9
+              },
+              {
+                "period": "Q2 '23",
+                "value": 1975.9
+              },
+              {
+                "period": "Q3 '23",
+                "value": 1928.5
+              },
+              {
+                "period": "Q4 '23",
+                "value": 1971.5
+              },
+              {
+                "period": "Q1 '24",
+                "value": 2069.8
+              },
+              {
+                "period": "Q2 '24",
+                "value": 2338.2
+              },
+              {
+                "period": "Q3 '24",
+                "value": 2474.3
+              },
+              {
+                "period": "Q4 '24",
+                "value": 2663.4
+              },
+              {
+                "period": "Q1 '25",
+                "value": 2859.6
+              },
+              {
+                "period": "Q2 '25",
+                "value": 3280.4
+              },
+              {
+                "period": "Q3 '25",
+                "value": 3456.5
+              },
+              {
+                "period": "Q4 '25",
+                "value": 4135.2
+              },
+              {
+                "period": "Q1 '26",
+                "value": 4872.9
+              },
+              {
+                "period": "Q2 '26",
+                "value": 4506.3
+              }
+            ]
+          }
+        ]
+      },
+      "as_of_date": "2026-06-30",
+      "published_at": null,
+      "provider_updated_at": null,
+      "fetched_at": "2026-12-08T15:43:12.634103Z",
+      "point_in_time_verified": false,
+      "source_url": "https://fsapi.gold.org/api/v11/charts/supply-and-demand/43",
+      "latest_annual": {
+        "period": 2025,
+        "value": 5027.972000000001,
+        "total_supply_tonnes": 5172.7447,
+        "gold_demand_excluding_otc_tonnes": 5027.972000000001,
+        "otc_and_other_residual_tonnes": 144.77269999999953
+      },
+      "latest_quarterly": {
+        "period": "Q2 '26",
+        "value": 941.7916,
+        "total_supply_tonnes": 1268.892,
+        "gold_demand_excluding_otc_tonnes": 941.7916,
+        "otc_and_other_residual_tonnes": 327.10040000000004
+      },
+      "use": "WGC Gold Demand excludes OTC and Other and includes jewellery fabrication, not just consumption. Supply minus this identified demand is an OTC-and-Other residual, not an observed physical surplus. It can include unobserved inventory changes and statistical residuals. The chart as-of date is the observation boundary, not a verified publication/update date. LBMA prices are a separate USD-per-ounce component; physical demand is not ETF flow."
+    }
+  ],
+  "derived_metrics": {},
+  "historical_backtest_eligible": false,
+  "context_instrument": "GC=F",
+  "context_basis": "Secondary official underlying-market context, not Binance positioning or chart prices; COT is futures positioning, not spot flow"
+}

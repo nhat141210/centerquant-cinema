@@ -1,0 +1,11 @@
+{
+  "name": "centerquant-dukascopy-adapter",
+  "private": true,
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "dukascopy-node": "1.52.0"
+  }
+}

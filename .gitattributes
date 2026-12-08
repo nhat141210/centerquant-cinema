@@ -1,0 +1,5 @@
+*.wav filter=lfs diff=lfs merge=lfs -text
+*.mp4 filter=lfs diff=lfs merge=lfs -text
+episodes/gold-story-3m-20261208/research/gold-snapshot.json -text whitespace=cr-at-eol
+episodes/gold-story-3m-20261208/research/silver-snapshot.json -text whitespace=cr-at-eol
+setup/centerquant-video-local.patch -text -diff
